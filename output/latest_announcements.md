@@ -1,218 +1,1033 @@
 # Steam announcements collected
 
-Generated: **2026-11-16T02:09:37Z**
-Collection window starts: **2026-11-01T02:09:37Z**
-Games checked: **479**
-New announcements: **40**
+Generated: **2026-11-23T02:45:53Z**
+Collection window starts: **2026-11-08T02:45:53Z**
+Games checked: **486**
+New announcements: **45**
 Games with request errors: **0**
 
 > This file is the raw weekly input for ChatGPT. It has not been AI-classified yet.
 > Items are collected from each game's Steam News RSS feed and restricted to Steam-hosted News Hub/community-announcement links.
 
-## 1. Chip Builder
+## 1. revere
 
-- **AppID:** 5095670
-- **Title:** Improved storytelling and bug fixes
-- **Published:** 2026-11-15T18:05:39Z
+- **AppID:** 1956330
+- **Title:** Revere Director's Cut Update
+- **Published:** 2026-11-22T19:42:15Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5095670/view/693151734943450085
-- **GID:** 693151734943450085
+- **URL:** https://store.steampowered.com/news/app/1956330/view/696530069632320878
+- **GID:** 696530069632320878
 
 ### Announcement text
 
-This update brings two things:
-Improved storytelling.
-The story of ChipCorp and its people is now told better across the game.
-Bug fixes.
-We fixed a number of bugs that players reported.
+Hey everyone!
+Two years ago, when we launched Revere, we were still learning about game development (it was our first game, after all). Since then we've received a ton of feedback, and a few weeks ago we decided to go back and fix and improve the game, because we still care deeply about it.
+If you tried it and never finished it, now's a good time to give it a second chance! (Be sure to delete your progress from the main menu first, as an old save file might break some things.)
+Changes:
+Improved game flow, UI and navigation
+Added more frequent save points
+Stage 3 is now fully localized
+Added much-needed settings (framerate cap, brightness adjustment and more)
+Added an in-game tutorial, plus an in-depth tutorial in the pause menu
+Improved sound effects and added volume sliders to the settings
+Fixed a ton of bugs
+Hope you enjoy it!
+
+---
+
+## 2. Breachway
+
+- **AppID:** 2118810
+- **Title:** Tactician Update - Balance patch #5
+- **Published:** 2026-11-22T17:38:42Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/2118810/view/690900570100204455
+- **GID:** 690900570100204455
+
+### Announcement text
+
+Balance: Sector 2 regulars and elite
+DW S02-A
+: The first Throttle Field now comes on turn 2 instead of turn 1.
+DW S02-C
+: Disable Radiators now comes every 3 turns instead of every 2.
+DW S02-D
+: The Guardian Flak is replaced by a Flak Cannon Mk.I. It fires 5 damage on turns 1 and 2, then reloads for a turn, and repeats. Targeting Array durability 20 → 14. Durable hull 44 → 46. The first shield now comes on turn 2.
+FR S02-B
+: The Laser Beams are tougher (22 durability, was 20). The Weapon Loader breaks sooner (12, was 14).
+FMC Small Mercies
+(Free Roamer elite): Charged Block gives 10 shield points (was 12). Its Amplified Beam grows with its shields, so it also hits a little softer.
+Balance: Sector 1
+SOL S01-D
+: Starts the fight with 4 shield points. It now raises its shield on the turn before each barrage, not on the same turn. Flak durability 18 → 20, shield generator 13 → 16.
+I think the balance is finally starting to settle in a half-way decent place, thank you for your patience while we keep noodling with some values here and there.
+There's more to come next week, including some card buffs, new perks and a new event.
+
+---
+
+## 3. PeeVPee
+
+- **AppID:** 5086460
+- **Title:** Release Date Update: November 27th!
+- **Published:** 2026-11-22T13:02:13Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/5086460/view/674012071495467855
+- **GID:** 674012071495467855
+
+### Announcement text
+
+Hey everyone!
+We're happy to announce that 
+Steam has finally approved the game!
+Unfortunately, the review process took longer than expected, as Steam requested several changes that needed to be addressed before release.
+The good news is that everything is now sorted out, and 
+the new official release date is November 27, 2026!
+🚀
+We're sorry for the delays and really appreciate your patience and support throughout this process.
+See you on November 27th!
+❤️
+https://store.steampowered.com/app/5086460/PeeVPee/?snr=1_5_1100__1100&utm_source=steamwidget
+Thank you for your understanding and patience. We're looking forward to getting the game into your hands!
+
+---
+
+## 4. Potions Galore
+
+- **AppID:** 5079620
+- **Title:** Major Update 1.0.7: Controller Support
+- **Published:** 2026-11-22T12:43:57Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/5079620/view/713418568234959734
+- **GID:** 713418568234959734
+
+### Announcement text
+
+Dear Apprentices, 
+We worked hard this week on the gamepad support and we are happy to announce that 
+full controller support will be available starting with this update
+. 
+We also value all of your feedback, so the following changes have also been implemented:
+Fixed elevator unlock not saving properly. Will require everyone with an active save to re-unlock it once. (Elevator still spawns at the top when entering the game, but it won't require unlocking a 2nd time).
+Video Quality settings has been split into detailed settings. Players can now customize exactly what they want in terms of performance. 
+We recommend turning shadows off first, as that has the highest performance gain.
+Default settings for the Steam Deck have been set to High, with shadows off.
+Inspect potion postprocessing effect has been removed.
+Increased Inspect rotation speed when using a gamepad
+Tutorial input action icons size has been increased from 24 to 32
+Reminder: we have a Category Mark Toggle in Gameplay options - Only for puzzle mode - if you want a harder experience, turn this off and puzzle ALL the potions, not just the ones you haven't correctly placed yet.
+NEW: Unlockable Potion Hint Toggle - we have added a toggle for this as requested. Puzzle mode has this off by default - we recommend you turn it off as well if you have an existing save and haven't found the unlockable potions. On by default for Relaxed mode
+There are still a couple of known issue that we did not manage to address in this update, but we'll continue working on them: 
+During loading screens, we have noticed tearing and artifacts sometimes appearing. We isolated the issue to be FreeSync / GSync related. Try enabling / disabling those features and see if it works. In any case, this only happens for loading screens, not gameplay.
+Some potions becoming invisible in very rare cases - as far as we know, saving, quitting to title and reentering fixes the issue.
+Elevator new mechanic:
+All potions on top of the elevator at any point have their physics activated. This will allow the elevator to carry potions up and down. Normally, potions become inactive after a while, but the elevator keeps them active and allows easy movement of bottles from lobby to the greenhouse. Works with your basket as well!
+Known issues:
+Sometimes the potions might get stuck in the air floating. Just recall the elevator and let it collect them.
+Worst case something goes wrong, just reset the potions.
+Some potions might be unhappy and make noises due to small collisions. Either find them and move them around, or lower the SFX sound volume.
+Warning - Loading too many potions on the elevator can have performance drawbacks, so be careful. Power comes with responsabilities!
+Enjoy playing with it, we are sure some of you will break it somehow!❤️
+Thank you for your patience and your support! We love reading your messages, and it fills our hearts hearing you enjoy the game! If you share screenshots or clips, feel free to tag us, so we can see your favorite potions and your pretty shops returning to order ❤️
+You can also join our DISCORD and share your experience with us, report bugs, suggest new features or hang out with us!
+Thank you,
+Playmunch team
+
+---
+
+## 5. Breachway
+
+- **AppID:** 2118810
+- **Title:** Tactician Update - Balance Patch #4
+- **Published:** 2026-11-22T11:26:36Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/2118810/view/690900570100204425
+- **GID:** 690900570100204425
+
+### Announcement text
+
+Balance: Sector 1 and the prologue
+KVF Homecoming
+(Starkin boss): Block now gives 10 shield points (was 12). The first Dampening Field now comes on turn 3 instead of turn 2.
+Prologue:
+The enemy in the third fight has 40 hull (was 48).
+Balance: Sector 2
+FMC Small Mercies
+(Free Roamer elite): The Amplified Beam now cools down for 1 turn after every 2 shots. Starting shield 12 → 8.
+FMC Grindstone
+(Free Roamer boss): Point Defense removed. Your missiles now get through.
+SCN Sol's Hammer
+(Solarii boss): Ion Baffle removed, so Ionize now works on it normally. Weapons Bay durability 26 → 22.
+
+---
+
+## 6. Startup Quest Bakery
+
+- **AppID:** 2907700
+- **Title:** SirKwitz 2 – learn to code by playing
+- **Published:** 2026-11-22T10:25:38Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/2907700/view/680767470935475320
+- **GID:** 680767470935475320
+
+### Announcement text
+
+Hi, bakers and future entrepreneurs!
+Running your shop in Startup Quest Bakery is all about making smart decisions step by step and seeing what happens. 
+SirKwitz 2
+trains the same muscle in a different way: instead of planning your bakery, you plan the moves of a quirky robot – and learn the basics of coding along the way.
+SirKwitz 2 is a beginner-friendly puzzle game that turns the basics of programming into something you can see and play. You give a quirky little robot a set of instructions, press play, and watch what happens. If it doesn't work, you think again, change a step and try once more. That's coding, really, and it's a lot more fun than it sounds.
+What's waiting for you
+40 puzzles
+that start gently and grow with you, all the way to some proper "aha!" moments.
+Real coding ideas
+– instructions, functions, loops and Booleans – turned into moves you can see on screen.
+No experience needed.
+It's made for anyone who thinks "programming" is a scary word: kids taking their first steps, parents and teachers, or the curious grown-up who never dared to try.
+Skills that last
+– problem solving, logical and computational thinking, patience and focus.
+▶ See SirKwitz 2 on Steam
+Thank you for being part of our community!
+— The Predict Edumedia team
+
+---
+
+## 7. SirKwitz
+
+- **AppID:** 2776550
+- **Title:** SirKwitz is back! Meet the sequel: SirKwitz 2
+- **Published:** 2026-11-22T10:24:18Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/2776550/view/699907769355993991
+- **GID:** 699907769355993991
+
+### Announcement text
+
+Hi, SirKwitz fans!
+Our little robot is back! Thank you to everyone who played the first SirKwitz – 
+SirKwitz 2
+is the sequel, and it picks up right where the original left off. If you solved the 28 puzzles of the first game, this is your next step: more levels (40 this time), new challenges and a stronger focus on using logic in many different situations.
+SirKwitz 2 is a beginner-friendly puzzle game that turns the basics of programming into something you can see and play. You give a quirky little robot a set of instructions, press play, and watch what happens. If it doesn't work, you think again, change a step and try once more. That's coding, really, and it's a lot more fun than it sounds.
+What's waiting for you
+40 puzzles
+that start gently and grow with you, all the way to some proper "aha!" moments.
+Real coding ideas
+– instructions, functions, loops and Booleans – turned into moves you can see on screen.
+No experience needed.
+It's made for anyone who thinks "programming" is a scary word: kids taking their first steps, parents and teachers, or the curious grown-up who never dared to try.
+Skills that last
+– problem solving, logical and computational thinking, patience and focus.
+▶ See SirKwitz 2 on Steam
+Thank you for being part of our community!
+— The Predict Edumedia team
+
+---
+
+## 8. Spirit of Europe - Origins
+
+- **AppID:** 1689280
+- **Title:** SirKwitz 2 – learn to code by playing
+- **Published:** 2026-11-22T10:22:58Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/1689280/view/717922167860233192
+- **GID:** 717922167860233192
+
+### Announcement text
+
+Hi, fellow travellers!
+In Spirit of Europe – Origins we walked alongside philosophers and scholars who believed that clear thinking can change the world. 
+SirKwitz 2
+is our playful take on a very modern kind of clear thinking: coding. Instead of ancient debates, you guide a quirky robot through puzzles, one logical step at a time.
+SirKwitz 2 is a beginner-friendly puzzle game that turns the basics of programming into something you can see and play. You give a quirky little robot a set of instructions, press play, and watch what happens. If it doesn't work, you think again, change a step and try once more. That's coding, really, and it's a lot more fun than it sounds.
+What's waiting for you
+40 puzzles
+that start gently and grow with you, all the way to some proper "aha!" moments.
+Real coding ideas
+– instructions, functions, loops and Booleans – turned into moves you can see on screen.
+No experience needed.
+It's made for anyone who thinks "programming" is a scary word: kids taking their first steps, parents and teachers, or the curious grown-up who never dared to try.
+Skills that last
+– problem solving, logical and computational thinking, patience and focus.
+▶ See SirKwitz 2 on Steam
+Thank you for being part of our community!
+— The Predict Edumedia team
+
+---
+
+## 9. Arhaekon
+
+- **AppID:** 1856490
+- **Title:** SirKwitz 2 – learn to code by playing
+- **Published:** 2026-11-22T10:21:34Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/1856490/view/696530069632320828
+- **GID:** 696530069632320828
+
+### Announcement text
+
+Hi, Arhaekon players!
+If you've made it through our dungeons, you already know the feeling: you plan every move before your minions take a single step, and one wrong choice can cost you the whole run. That same "think ahead, try, adjust, try again" feeling is at the heart of our other game, 
+SirKwitz 2
+. No abominations this time – just a small, stubborn robot who needs you to tell it exactly what to do.
+SirKwitz 2 is a beginner-friendly puzzle game that turns the basics of programming into something you can see and play. You give a quirky little robot a set of instructions, press play, and watch what happens. If it doesn't work, you think again, change a step and try once more. That's coding, really, and it's a lot more fun than it sounds.
+What's waiting for you
+40 puzzles
+that start gently and grow with you, all the way to some proper "aha!" moments.
+Real coding ideas
+– instructions, functions, loops and Booleans – turned into moves you can see on screen.
+No experience needed.
+It's made for anyone who thinks "programming" is a scary word: kids taking their first steps, parents and teachers, or the curious grown-up who never dared to try.
+Skills that last
+– problem solving, logical and computational thinking, patience and focus.
+▶ See SirKwitz 2 on Steam
+Thank you for being part of our community!
+— The Predict Edumedia team
+
+---
+
+## 10. Anurak
+
+- **AppID:** 5049720
+- **Title:** Prepare to Hide... 💀
+- **Published:** 2026-11-22T08:25:21Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/5049720/view/669508471871243129
+- **GID:** 669508471871243129
+
+### Announcement text
+
+Hi explorers, I've decided to make this game a little more... interactive. There will be moments when you'll have to sneak, hide, and search for things under pressure in order to achieve your goals. Fail to stay out of sight, and the monster will 💀💀💀 you.
+
+---
+
+## 11. Youth Center Simulator
+
+- **AppID:** 4642040
+- **Title:** Youth Center Simulator is out now – free to play!
+- **Published:** 2026-11-21T21:46:13Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/4642040/view/703285469074424688
+- **GID:** 703285469074424688
+
+### Announcement text
+
+Hi everyone! 
+Youth Center Simulator
+is now available on Steam, and it's free to play.
+You start with an empty building, a small budget and an organization that has plenty of room to grow. Add offices, classrooms, digital spaces, arts and sports areas, and turn the building into a real community hub for young people.
+Build your team
+– hire administrators, facilitators, mentors and support staff, and develop skills in digital, STEM, culture, civic participation, entrepreneurship, sport and personal development.
+Find funding
+– search for opportunities, prepare grant applications and deliver what you promised: activities, workshops, partners and measurable results.
+Handle the unexpected
+– staff issues, broken facilities and surprise events will test your planning.
+Your center, your strategy
+– focus on digital, sports, arts or something else. See what works and learn from it.
+Optional: test what you've learned
+Want to see how much you learn while playing? Youth Center Simulator comes with an optional initial and final assessment on the Digi-Youth Kit e-learning platform. This part is completely optional – you can play the game without it.
+If you'd like to take part:
+Create a free account on the 
+Digi-Youth Kit platform
+and enrol in the 
+Youth Centre Simulator – e-Game course
+.
+Read the 
+Introduction page
+– this unlocks the initial quiz.
+Complete the 
+Initial Assessment
+quiz to check your current knowledge (one attempt).
+Play Youth Center Simulator.
+Take the 
+Final Assessment
+quiz to see how your knowledge has improved, and leave us your thoughts in the game feedback form.
+You'll find both quizzes in the 
+Youth Centre Simulator course
+.
+Thanks for playing! If you enjoy the game, a review on Steam helps us a lot, and we'd love to hear your ideas in the discussions.
+— The Predict Edumedia team
+
+---
+
+## 12. Startup Quest Bakery
+
+- **AppID:** 2907700
+- **Title:** Our new game is out: Youth Center Simulator – free on Steam!
+- **Published:** 2026-11-21T21:20:26Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/2907700/view/680767470935475293
+- **GID:** 680767470935475293
+
+### Announcement text
+
+Hi everyone! We've just released our latest game, 
+Youth Center Simulator
+, and it's free to play.
+You start with an empty building, a small budget and an organization that has plenty of room to grow. Add offices, classrooms, digital spaces, arts and sports areas, and turn the building into a real community hub for young people.
+Build your team
+– hire administrators, facilitators, mentors and support staff, and develop skills in digital, STEM, culture, civic participation, entrepreneurship, sport and personal development.
+Find funding
+– search for opportunities, prepare grant applications and deliver what you promised: activities, workshops, partners and measurable results.
+Handle the unexpected
+– staff issues, broken facilities and surprise events will test your planning.
+Your center, your strategy
+– focus on digital, sports, arts or something else. See what works and learn from it.
+Optional: test what you've learned
+Want to see how much you learn while playing? Youth Center Simulator comes with an optional initial and final assessment on the Digi-Youth Kit e-learning platform. This part is completely optional – you can play the game without it.
+If you'd like to take part:
+Create a free account on the 
+Digi-Youth Kit platform
+and enrol in the 
+Youth Centre Simulator – e-Game course
+.
+Read the 
+Introduction page
+– this unlocks the initial quiz.
+Complete the 
+Initial Assessment
+quiz to check your current knowledge (one attempt).
+Play Youth Center Simulator.
+Take the 
+Final Assessment
+quiz to see how your knowledge has improved, and leave us your thoughts in the game feedback form.
+You'll find both quizzes in the 
+Youth Centre Simulator course
+.
+▶ Play Youth Center Simulator for free on Steam
+Thanks for playing our games – we'd love to hear what you think!
+— The Predict Edumedia team
+
+---
+
+## 13. SirKwitz 2
+
+- **AppID:** 3546820
+- **Title:** Our new game is out: Youth Center Simulator – free on Steam!
+- **Published:** 2026-11-21T21:18:52Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/3546820/view/675137971401261999
+- **GID:** 675137971401261999
+
+### Announcement text
+
+Hi everyone! We've just released our latest game, 
+Youth Center Simulator
+, and it's free to play.
+You start with an empty building, a small budget and an organization that has plenty of room to grow. Add offices, classrooms, digital spaces, arts and sports areas, and turn the building into a real community hub for young people.
+Build your team
+– hire administrators, facilitators, mentors and support staff, and develop skills in digital, STEM, culture, civic participation, entrepreneurship, sport and personal development.
+Find funding
+– search for opportunities, prepare grant applications and deliver what you promised: activities, workshops, partners and measurable results.
+Handle the unexpected
+– staff issues, broken facilities and surprise events will test your planning.
+Your center, your strategy
+– focus on digital, sports, arts or something else. See what works and learn from it.
+Optional: test what you've learned
+Want to see how much you learn while playing? Youth Center Simulator comes with an optional initial and final assessment on the Digi-Youth Kit e-learning platform. This part is completely optional – you can play the game without it.
+If you'd like to take part:
+Create a free account on the 
+Digi-Youth Kit platform
+and enrol in the 
+Youth Centre Simulator – e-Game course
+.
+Read the 
+Introduction page
+– this unlocks the initial quiz.
+Complete the 
+Initial Assessment
+quiz to check your current knowledge (one attempt).
+Play Youth Center Simulator.
+Take the 
+Final Assessment
+quiz to see how your knowledge has improved, and leave us your thoughts in the game feedback form.
+You'll find both quizzes in the 
+Youth Centre Simulator course
+.
+▶ Play Youth Center Simulator for free on Steam
+Thanks for playing our games – we'd love to hear what you think!
+— The Predict Edumedia team
+
+---
+
+## 14. SirKwitz
+
+- **AppID:** 2776550
+- **Title:** Our new game is out: Youth Center Simulator – free on Steam!
+- **Published:** 2026-11-21T21:17:14Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/2776550/view/699907769355993952
+- **GID:** 699907769355993952
+
+### Announcement text
+
+Hi everyone! We've just released our latest game, 
+Youth Center Simulator
+, and it's free to play.
+You start with an empty building, a small budget and an organization that has plenty of room to grow. Add offices, classrooms, digital spaces, arts and sports areas, and turn the building into a real community hub for young people.
+Build your team
+– hire administrators, facilitators, mentors and support staff, and develop skills in digital, STEM, culture, civic participation, entrepreneurship, sport and personal development.
+Find funding
+– search for opportunities, prepare grant applications and deliver what you promised: activities, workshops, partners and measurable results.
+Handle the unexpected
+– staff issues, broken facilities and surprise events will test your planning.
+Your center, your strategy
+– focus on digital, sports, arts or something else. See what works and learn from it.
+Optional: test what you've learned
+Want to see how much you learn while playing? Youth Center Simulator comes with an optional initial and final assessment on the Digi-Youth Kit e-learning platform. This part is completely optional – you can play the game without it.
+If you'd like to take part:
+Create a free account on the 
+Digi-Youth Kit platform
+and enrol in the 
+Youth Centre Simulator – e-Game course
+.
+Read the 
+Introduction page
+– this unlocks the initial quiz.
+Complete the 
+Initial Assessment
+quiz to check your current knowledge (one attempt).
+Play Youth Center Simulator.
+Take the 
+Final Assessment
+quiz to see how your knowledge has improved, and leave us your thoughts in the game feedback form.
+You'll find both quizzes in the 
+Youth Centre Simulator course
+.
+▶ Play Youth Center Simulator for free on Steam
+Thanks for playing our games – we'd love to hear what you think!
+— The Predict Edumedia team
+
+---
+
+## 15. Spirit of Europe - Origins
+
+- **AppID:** 1689280
+- **Title:** Our new game is out: Youth Center Simulator – free on Steam!
+- **Published:** 2026-11-21T21:15:14Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/1689280/view/717922167860233161
+- **GID:** 717922167860233161
+
+### Announcement text
+
+Hi everyone! We've just released our latest game, 
+Youth Center Simulator
+, and it's free to play.
+You start with an empty building, a small budget and an organization that has plenty of room to grow. Add offices, classrooms, digital spaces, arts and sports areas, and turn the building into a real community hub for young people.
+Build your team
+– hire administrators, facilitators, mentors and support staff, and develop skills in digital, STEM, culture, civic participation, entrepreneurship, sport and personal development.
+Find funding
+– search for opportunities, prepare grant applications and deliver what you promised: activities, workshops, partners and measurable results.
+Handle the unexpected
+– staff issues, broken facilities and surprise events will test your planning.
+Your center, your strategy
+– focus on digital, sports, arts or something else. See what works and learn from it.
+Optional: test what you've learned
+Want to see how much you learn while playing? Youth Center Simulator comes with an optional initial and final assessment on the Digi-Youth Kit e-learning platform. This part is completely optional – you can play the game without it.
+If you'd like to take part:
+Create a free account on the 
+Digi-Youth Kit platform
+and enrol in the 
+Youth Centre Simulator – e-Game course
+.
+Read the 
+Introduction page
+– this unlocks the initial quiz.
+Complete the 
+Initial Assessment
+quiz to check your current knowledge (one attempt).
+Play Youth Center Simulator.
+Take the 
+Final Assessment
+quiz to see how your knowledge has improved, and leave us your thoughts in the game feedback form.
+You'll find both quizzes in the 
+Youth Centre Simulator course
+.
+▶ Play Youth Center Simulator for free on Steam
+Thanks for playing our games – we'd love to hear what you think!
+— The Predict Edumedia team
+
+---
+
+## 16. Arhaekon
+
+- **AppID:** 1856490
+- **Title:** Our new game is out: Youth Center Simulator – free on Steam!
+- **Published:** 2026-11-21T20:59:47Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/1856490/view/696530069632320770
+- **GID:** 696530069632320770
+
+### Announcement text
+
+Hi everyone! We've just released our latest game, 
+Youth Center Simulator
+, and it's free to play.
+You start with an empty building, a small budget and an organization that has plenty of room to grow. Add offices, classrooms, digital spaces, arts and sports areas, and turn the building into a real community hub for young people.
+Build your team
+– hire administrators, facilitators, mentors and support staff, and develop skills in digital, STEM, culture, civic participation, entrepreneurship, sport and personal development.
+Find funding
+– search for opportunities, prepare grant applications and deliver what you promised: activities, workshops, partners and measurable results.
+Handle the unexpected
+– staff issues, broken facilities and surprise events will test your planning.
+Your center, your strategy
+– focus on digital, sports, arts or something else. See what works and learn from it.
+Optional: test what you've learned
+Want to see how much you learn while playing? Youth Center Simulator comes with an optional initial and final assessment on the Digi-Youth Kit e-learning platform. This part is completely optional – you can play the game without it.
+If you'd like to take part:
+Create a free account on the 
+Digi-Youth Kit platform
+and enrol in the 
+Youth Centre Simulator – e-Game course
+.
+Read the 
+Introduction page
+– this unlocks the initial quiz.
+Complete the 
+Initial Assessment
+quiz to check your current knowledge (one attempt).
+Play Youth Center Simulator.
+Take the 
+Final Assessment
+quiz to see how your knowledge has improved, and leave us your thoughts in the game feedback form.
+You'll find both quizzes in the 
+Youth Centre Simulator course
+.
+▶ Play Youth Center Simulator for free on Steam
+Thanks for playing our games – we'd love to hear what you think!
+— The Predict Edumedia team
+
+---
+
+## 17. Fogreaver
+
+- **AppID:** 3584260
+- **Title:** Fogreaver has an official release date: January 19, 2027
+- **Published:** 2026-11-21T11:56:21Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/3584260/view/714544468141802286
+- **GID:** 714544468141802286
+
+### Announcement text
+
+It's official. Fogreaver launches on January 19, 2027.
+Mark it in your calendar. In less than two months the gates of Base Camp open, and the fog is waiting.
+Every run, you head out with what you can carry, pick a map and go in. Everything you earn out there is yours only once the last infected on that map is dead. Fall before that, and the run is gone. Clear it, and you come back richer, better armed and ready for something worse.
+Ten maps, each one crawling with hordes of infected ready to test you. Plan every move and break the horde into pieces you can handle, or charge headfirst into the thick of it. Either way, it's a real fight. And one rule never bends: clear the map, bank the run.
+I've poured everything into this game, and I can't wait for you to finally get your hands on it.
+Wishlist now
+A wishlist is the single biggest thing you can do for a game like this before launch, and Steam will let you know the moment it's out. See you in the fog on January 19.
+Trinnky Studio
+https://store.steampowered.com/app/3584260/
+
+---
+
+## 18. Breachway
+
+- **AppID:** 2118810
+- **Title:** Tactician Update - Balance Patch #3
+- **Published:** 2026-11-21T08:48:59Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/2118810/view/690900570100204296
+- **GID:** 690900570100204296
+
+### Announcement text
+
+One more balance pass, as we're getting more combat data in and we're getting a more accurate picture of problem areas.
+Balance: bosses
+SCN Tranquility
+: Heavy Flak damage 12 → 10. Flash Shields now give 5 shield points (was 6).
+SCN Sol's Hammer
+: Hull 95 → 90. Each flak cannon has 2 less durability (Flak Cannon Mk.I 22 → 20, Flak Shredder 28 → 26, Heavy Flak Mk.II 32 → 30). Charged Block now gives 9 shield points (was 10).
+Tyrant:
+The Resistor Field now takes 4 turns to charge (was 3).
+Balance: Sector 2 enemies
+DW-S02C:
+Its first Incendiary Volley now charges for 2 turns, so it no longer fires on turn 1.
+FR S02B:
+The Unspent Energy Upgrade now takes 4 turns to charge (was 3). The first one still comes on turn 3.
+DW S02 A:
+The Throttle Field now takes 3 turns to charge (was 2).
+
+---
+
+## 19. Wildsite
+
+- **AppID:** 2649120
+- **Title:** Wildsite: v0.611.20 Building Update & Fixes
+- **Published:** 2026-11-20T20:55:47Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/2649120/view/704411368981267242
+- **GID:** 704411368981267242
+
+### Announcement text
+
+Hey guys,
+We're back with a big update focused on how you build your bases and gather resources across Wildsite.
+First up: 
+Multitool quality-of-life
+. You no longer need to hold Aim down just to mine or harvest—point and zap right away! (Traditional weapons like the Plasma Pistol still require aiming before firing). Plus, Tier I Attachments now mine 12% faster.
+On the 
+Building
+front, we're introducing 
+Structural Integrity
+. Gravity is officially undefeated, so support your floors properly unless you want your roof collapsing on you. To help you reach new heights, we've added 
+Stairs
+to your Blueprint PDA, fixed wall-snapping quirks, expanded piece combinations, and you can now build near/into trees. 
+#TreeHouseGang
+, rise up.
+🏗️ Base Building Overhaul
+Structural Integrity Added:
+Buildings now calculate structural support. Plan your load-bearing walls and foundations carefully so your base doesn't collapse on you.
+Tree Bases Enabled:
+You can now build bases directly in trees ( #tree-house-gang ).
+New Building Piece – Stairs:
+Added craftable stairs to the Blueprint PDA.
+Expanded Combinations:
+Added more variety and flexibility to how building pieces can be combined.
+Snap Fixes:
+Fixed several wall-snapping issues when placing building items.
+PDA Weapon Holster Fix:
+Fixed a bug where equipping the Building PDA didn't unequip your active weapon, causing you to accidentally attack/shoot on left-click while trying to place structures.
+🛠️ Multitool & Mining Revamp
+No-Aim Multitool Usage:
+Revamped the Multitool so you no longer need to Aim to use it. Standard weapons (such as the Plasma Pistol) still require Aim + Shoot.
+Camera Offset Adjustment:
+Set 
+camera_offset 
+to 
+0.5 
+for better visibility and framing during combat and mining. 
+Faster Tier I Mining:
+Increased mining speed with Tier I Attachments by 
+12%
+.
+⚡ Plasma Storms & Environment
+Shorter, Deadlier Storms:
+Reduced Plasma Storm duration by 
+35%
+, but increased damage to both buildings and players by 
+20%
+.
+Higher Frequency:
+Increased the spawn chance of Plasma Storms, keep an eye on the sky.
+Audio Tuning:
+Fixed Plasma Storm audio so it properly scales with the 
+SFX Volume
+slider, and lowered its overall baseline volume.
+🍖 Survival, Combat & UI
+Food Buff Rebalance:
+Revisited all food items across the board. Foods now restore more Health, Hunger, and Thirst, though certain items had their secondary buffs toned down or their poison chance increased.
+Cheaper Ammo:
+Reduced the Metal Scrap required to craft Plasma Bullets.
+Radar Improvements:
+Added player name tags and player icons directly onto the radar for easier co-op tracking.
+🐛 Bug Fixes (Multiplayer & Bob)
+Cargo Sync:
+Fixed an inventory synchronization bug on cargo containers.
+Quest XP Sync:
+Fixed a bug that occasionally triggered duplicate XP gains during quest synchronization.
+Bob Dialogue Loops:
+Fixed a bug where Bob's story trigger kept re-firing after the initial dialogue was already finished.
+Object Comment Spam:
+Fixed an issue where Door Frames (and other world objects) repeatedly triggered Bob's commentary. Once he comments on an object, it won't repeat.
+Keep the feedback coming on Discord and Steam Discussions. See you out there!
+Cheers,
+The Dev Team - Alex & Cosmin
+
+---
+
+## 20. Breachway
+
+- **AppID:** 2118810
+- **Title:** Tactician Update - Balance pass #2: Grindstone nerfs
+- **Published:** 2026-11-20T20:04:45Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/2118810/view/690900570100204246
+- **GID:** 690900570100204246
+
+### Announcement text
+
+Balance: FMC Grindstone
+The Grindstone is still the most difficult boss in the game, so here's pass at...grinding him down a bit ಠ__ಠ.
+The Ion Cannon now cools down for 1 turn after every 2 shots.
+Mining Laser durability decreased: 34 → 30.
+Charged Block now gives 10 shield points (was 12).
+
+---
+
+## 21. Red Dust Colony
+
+- **AppID:** 2536140
+- **Title:** We're partnering with Crytivo!
+- **Published:** 2026-11-20T16:03:15Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/2536140/view/706663168796001125
+- **GID:** 706663168796001125
+
+### Announcement text
+
+Hello everyone! 
+I'd like to take some time today to write something that isn't quite the usual DevLog. Don't worry, another DevLog is on the way, but first, we have some awesome news about the future of Red Dust Colony.
+Over the past year or so we've had numerous talks with game publishers because while we're confident in our ability to deliver the game we envision, we've always recognized that marketing and bringing a game to players around the world require a different set of skills. 
+We were fortunate enough to be in a position where we could take our time and be selective. Our approach was simple: if a partnership didn't feel like a definite yes, it was a no.
+After speaking with the people at Crytivo a few times, we found ourselves significantly more excited and positive about a partnership than ever before. They had played the demo and it was obvious they understood what we're trying to build. They answered our more difficult questions with reassurance and openness rather than defensiveness and were happy to change the terms down to the small details.
+So today, we're happy to officially announce that Red Dust Colony is partnering with Crytivo!
+Crytivo will be handling marketing and distribution, helping us introduce Red Dust Colony to more players around the world, while we continue focusing on what matters most to us: making the best game we can.
+One thing doesn't change:
+Red Dust Colony remains our game.
+We retain full ownership of the IP and complete creative control over the game's direction. Every development decision from gameplay mechanics to the world we're building remains in our hands. This partnership is about giving our game a better opportunity to reach a wider audience, not about changing what the game is in any way.
+Development will continue the same way as before although we're now feeling even more ambitious about what lies ahead!
+An Update on the Demo
+Since we released the demo publicly we've had a lot of suggestions and issue reports that we're still going through. Because of your support we've implemented numerous QoL features, addressed all sorts of tricky edge cases and refined various aspects of the game.
+Behind the scenes, development has continued moving forward, and the current development build has already changed significantly compared to the publicly available demo. In fact, many of the issues still being reported have already been addressed in our newer builds.
+We're also preparing some substantial new features and systems that will bring major changes to the game. As you can imagine, this will involve plenty of iteration, testing and occasionally breaking things along the way.
+For that reason, 
+we've decided to temporarily take the current demo offline until closer to release
+. We want the next public experience to properly reflect what Red Dust Colony has become, rather than leave you with an increasingly outdated version of the game.
+We understand that this might be disappointing for some of you, and we genuinely appreciate everyone who has played the demo and shared feedback. Closed playtesting will continue in the meantime, helping us refine these upcoming changes.
+What's Next?
+Keep an eye out for our next DevLog, where I'll go over the power system rework, the new prospecting system and changes to mining.
+That's it for now. We're excited about this next chapter and can't wait to show you what we've been working on!
+Make sure to join our Discord and add the game to your Wishlist!
+https://discord.gg/8jPVJpQhc
+https://store.steampowered.com/app/2536140/Red_Dust_Colony/
+
+---
+
+## 22. Breachway
+
+- **AppID:** 2118810
+- **Title:** Tactician Update - Balance patch #1
+- **Published:** 2026-11-20T12:53:27Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/2118810/view/690900570100204192
+- **GID:** 690900570100204192
+
+### Announcement text
+
+As expected, balance was off by quite a margin on some enemies, the sector 2 bosses especially proved to be too difficult for new players.
+We are keeping a close eye on analytics however, and we've already started tuning the game's balance, and will do so on a daily basis until balance is in a better shape. 
+Sector 1 enemies
+SCN Tranquility
+(Solarii boss): Flak Barrage 3×3 → 3×2. Engineering Bay durability 28 → 24.
+The Sovereign Debt
+(Deadweight boss): The first Suppression Field now comes on turn 3 instead of turn 2. The torpedo tubes now alternate: every second torpedo is replaced by a 3×3 missile volley, on the same rhythm.
+Sector 2 enemies
+FMC Grindstone
+(Free Roamer boss): Hull 100 → 90. Deep Bore damage 12 → 9. Ion Cannon durability 24 → 20, Shield Generator 28 → 24, Point Defense 18 → 16.
+KVF Closing Embrace
+(Starkin boss): Hull 90 → 85. Rail Shot damage 20 → 16. Shield Generator durability 26 → 24. The first Interdiction Field now comes on turn 3 instead of turn 2.
+SCN Sol's Hammer
+(Solarii boss): Hull 100 → 95. Flak Cannon Mk.I durability 24 → 22, Weapons Bay 30 → 26.
+FMC Small Mercies
+(Free Roamer elite): Hull 70 → 60. The Amplified Beam now fires for the first time on turn 2 instead of turn 1. Blinding Beam laser durability 24 → 22.
+SCN Callisto
+(Solarii elite): Hull 80 → 75.
+Solarii flak sentry
+(Sector 2): Hull 50 → 46. Shredder Flak durability 26 → 24.
+Starkin reforming-shield ship
+(Sector 2): The pulse laser now cools down for 1 turn after every 2 shots.
+Bug fixes
+Star map:
+Right-clicking or middle-clicking a node (to pan or rotate the map) no longer moves your ship to it. Only a left-click moves your ship now.
+Star map:
+While the ship screen is open, a stray click on a distant node no longer moves your ship toward it. Only a node right next to you moves your ship from that screen.
+
+---
+
+## 23. Battle Planes Multiplayer
+
+- **AppID:** 3373790
+- **Title:** Now in 6 Languages! 🌍✈️
+- **Published:** 2026-11-20T02:49:07Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/3373790/view/680767470935475045
+- **GID:** 680767470935475045
+
+### Announcement text
+
+Hi pilots! 👋
+I've been hard at work on 
+Battle Planes Multiplayer
+, and I'm excited to share that the game now supports 
+6 languages
+! 🎉
+English 🇬🇧
+Română (
+Avioane pe hârtie: Online
+) 🇷🇴
+简体中文 (
+炸飞机 Battle Planes：在线对战
+) 🇨🇳
+繁體中文 (
+炸飛機 Battle Planes：線上對戰
+) 🇭🇰
+Русский (
+Самолёты на бумаге: онлайн
+) 🇷🇺
+Українська (
+Літаки на папері: онлайн
+) 🇺🇦
+You can switch languages anytime in Settings. ⚙️
+More updates are right around the corner, starting with the 
+free Steam demo this weekend
+! ✈️ Wishlist the game so you don't miss it, and feel free to hop into the 
+Discord
+to find matches or share feedback. 🙌
+Which language are you playing in — and what language should I add next? Drop a comment below! 💬
+See you in the sky!
+George / Duct Tape Games
+
+---
+
+## 24. Station 58
+
+- **AppID:** 3757660
+- **Title:** 10 Playtest Early Access Giveaway!
+- **Published:** 2026-11-19T20:49:35Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/3757660/view/711166768421274263
+- **GID:** 711166768421274263
+
+### Announcement text
+
+Can't wait any longer to jump into Station58? 👀
+We're running a 10 key giveaway that will give access to our upcoming playtest early! 🔑
+Try the game before anyone else on Dec 1st, good luck!
+Register here: 
+https://forms.gle/3fK6VKeposydcjSa7
+
+---
+
+## 25. Breachway
+
+- **AppID:** 2118810
+- **Title:** Save 50% Off on Breachway
+- **Published:** 2026-11-19T18:30:30Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/2118810/view/690900570100203795
+- **GID:** 690900570100203795
+
+### Announcement text
+
+Dive into the tactical space battles of Breachway at a 50% discount during its Steam Daily Deal! 
+Breachway combines deck-building strategy with turn-based combat, allowing you to customize your ship, manage resources, and face challenging encounters across the galaxy. Upgrade your ship and adapt your tactics to emerge victorious.
+https://store.steampowered.com/app/2118810/Breachway/
+
+---
+
+## 26. Chip Builder
+
+- **AppID:** 5095670
+- **Title:** Build a Computer grows: new milestones, leaderboards, Workshop and custom levels
+- **Published:** 2026-11-19T16:36:08Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/5095670/view/705537268888109664
+- **GID:** 705537268888109664
+
+### Announcement text
+
+This is the biggest update to Build a Computer so far.
+New in Build a Computer
+Three new milestones wait after the Snake computer. M15 Arithmetic adds shifters, comparators, multipliers and dividers. In M16 Puzzles, your own CPU sorts numbers, finds primes, solves the Tower of Hanoi, drives a robot through a maze and wins at Nim. M17 Advanced CPU takes you through forwarding, pipelines, caches, interrupts and a 32-bit CPU.
+Optimisation challenges give an extra medal for a very fast or a very small design. Three new achievements come with them.
+Steam leaderboards rank your best score on every step. Only designs you build yourself count.
+You can save any design as a file and share it, or publish it on the Steam Workshop.
+Custom levels: build your own puzzles in the new level editor, play the levels other players make, and share yours on the Workshop.
+The sandbox grows: memories up to 1 MB, a colour display, a keyboard device and a faster MAX speed.
+The assembler understands macros and expressions. The parts list has a search box, and Tab places a part by its name.
+New lessons explain every new part, and the whole update speaks all 11 languages.
+Fixes
+M14 can now be solved by hand: network ports and timers you place get the right settings, and old saves are repaired.
+Many small layout fixes in every language.
 Thank you for playing, and for telling us what to improve. Please keep writing in the discussions: we read every post.
 
 ---
 
-## 2. Anurak
-
-- **AppID:** 5049720
-- **Title:** A little sneak peek of my latest work on Anurak
-- **Published:** 2026-11-15T10:41:45Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5049720/view/694277726961402588
-- **GID:** 694277726961402588
-
-### Announcement text
-
-Hi explorers,
-I've been working on one of the intermediary levels after the demo. I expect to have it 80–90% complete by next week. The screws will be tightened later in development (adding notes, lore, final sounds and effects, etc.).
-Stay tuned!
-
----
-
-## 3. Potions Galore
+## 27. Potions Galore
 
 - **AppID:** 5079620
-- **Title:** Hotfix 1.0.5.1
-- **Published:** 2026-11-15T09:19:17Z
+- **Title:** Weekly Updates
+- **Published:** 2026-11-19T16:03:14Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5079620/view/712292033362920298
-- **GID:** 712292033362920298
-
-### Announcement text
-
-Fixed an Amniotic Tarasque potion in the basement being sunk into the ground. 
-Reset the potions or use Sibling sight to find it.
-
----
-
-## 4. Quantum Odyssey
-
-- **AppID:** 2802710
-- **Title:** New content, custom controls, translations
-- **Published:** 2026-11-15T08:04:28Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/2802710/view/717921532895036357
-- **GID:** 717921532895036357
-
-### Announcement text
-
-Dear Seekers,
-This is probably the final major patch before the full release of the game, planned for 14 February 2027. All I have left on my list is add additional achievements and collectables for the game. 2 years of quality of life improvements so far and I really hope the game is now in a state that will make everybody happy. I think we added everything that the community requested and more. 
-Short list:
-Clearer tutorials:
-Improved scientific terminology, mathematical notation and translations, fixed visible scripting text in dialogue. Added full latec support, the math now looks beautiful.
-Improved sigil displays:
-Corrected value positioning, complex-number formatting and hover behaviour. Values stay anchored above their sigils, with hovered tooltips brought to the front.
-Better puzzle statistics:
-Solution comparisons now include tied results, with clearer wording and improved layouts.
-More convenient controls:
-Added default gate shortcuts, mouse-wheel scrolling for sage letters, and circuit-panel sounds, key bindings and the ability to set shortcuts for gates.
-Smoother progression:
-Improved texts and puzzle reward logic.
-Now available in 25 languages!
-Expanded localization across tutorials, module descriptions, menus, the encyclopedia, achievements and collectible tooltips. If you find mistakes, write to us.
-Automatic language selection:
-On first launch, the game follows your Steam game language when supported. Your manual language choice is remembered.
-Improved interface:
-Better spacing, readability and layouts across languages, including Arabic and Hindi. Fixed encyclopedia category sizing and text overflows.
-Additional polish:
-Improved multilingual player-name support, cleaned up unused assets, removed the old feedback and patch-notes menus, and addressed build and security-related configuration issues and a whole lot more but it's tiny boring stuff most people won't even notice.
-Let us know how you feel about the game by leaving a 
-steam review
-. We check these everyday!
-If there is anything else you'd like in the game, please write to us. Discord is the best way to keep in touch with us and the community.
-
----
-
-## 5. Arcadian Days
-
-- **AppID:** 3610170
-- **Title:** Big Performance Update + GTA 6 Celebration Discount
-- **Published:** 2026-11-14T22:47:46Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/3610170/view/678515036155544411
-- **GID:** 678515036155544411
-
-### Announcement text
-
-Hello everyone, 
-I've just updated the game with a very important update that finally bring some much needed graphic settings and optimisation improvements. 
-Besides this and to celebrate the release of GTA 6, the game is on discount ! I am sure a lot of you(including me) will visit Leonida next week so why not stop by Bucuria ? :) 
-Here's what you can expect in the update : 
-Performance and Optimization improvements across the board, making the game run much smoother.
-
-DLSS, DLAA added + TSR settings - This one is massive as it will help many of you run the game much smoother based on your specs. I heavily recommend DLSS but the default TSR also has different settings to render the resolution, from 67% to 100%, full native resolution. I am planning to add FSR very soon, I do not have an AMD graphics card so it will be quite tricky to test, if any of you have AMD graphics please let me know and we can test an FSR version together. 
-New graphic option for Ray Tracing, I recommend turning it off if you cannot reach a stable 60fps, the game will still look gorgeous. Shadows and Global Illumination settings will also make a big difference. 
-Option to turn Motion Blur on or off based on your preferences. 
-Improvements to controller support
-Gameplay and World Changes
-Arcadian Days now has some additional detail in the landscape, with wider ranging foliage and clusters of flowers
-Removed the zoom in during dialogue, keeping the game more immersive and also fixing a bug where the zoom would get stuck unless accessing the inventory
-Fixed a bug where sometimes progress would reset when entering a new area
-The little sheep in Ult can now be petted!
-As always I will continue to work on performance, I have been able to run the game on the highest settings up to 90fps in some areas, but some areas might still have some framerate drops, please let me know if you spot them! Arcadian Days is meant to be played at 60fps so for future updates the priority will be to add even more detail while keeping a stable smooth framerate across a multitude of platforms. Find the settings that work best for you :) 
-Please do let me know how this new update works for you and if you see improvements in performance. I wanted to release this patch first before continuing work on the content update. 
-As always, let me know of any feedback, thoughts or performance issues! 
-Thank you as always for your support, 
-Cal, Arcadian Days Developer
-
----
-
-## 6. Potions Galore
-
-- **AppID:** 5079620
-- **Title:** V1.0.5 - Lobby rework & Potion Visuals Update
-- **Published:** 2026-11-14T21:59:58Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5079620/view/712292033362920269
-- **GID:** 712292033362920269
+- **URL:** https://store.steampowered.com/news/app/5079620/view/713418568234959377
+- **GID:** 713418568234959377
 
 ### Announcement text
 
 Dear Apprentices,
-We first want to 
-thank you for your patience and your continuous support!
-We know our launch was not perfect and we have been reading your comments, investigating the reported issues and pushing updates every day. 
-We know it has been frustrating for some of you, to not be able to enjoy our game properly, and we hope to address some of the issues with this update. 
-We are still investigating everything else, and will push updates as fast as our small team can resolve them. Again, thank you for your understanding! 🫶
-Potions Visual Update
-
-Materials on some of the potions have been updated
-to better differentiate them. Not every bottle was up to our standard at launch, with many looking too similar, so we really wanted to address this.
-Remember you can Inspect all potions to see them up close!
-Lobby Rework
-For our first time apprentices, the Lobby was a bit overwhelming and underwhelming at the same time.
-Overwhelming
-due to the amount of potions right from the beginning.
-Underwhelming
-due to the lack of potion sets that could give you that sense of satisfaction we all seek from our tidy ups.
-In order to address this, we have swapped many of the unique potions from the lobby and spread them around, replacing them with full or partially full sets.
-We hope you will find it a much more pleasant sorting experience, and it should allow you to better flow from the Lobby to the other floors.
-
-Unlock Potions
-The potions that unlock the barriers have been repositioned and visually updated, to be more intuitive to find. While we wanted a bit of level separation, we did not intend for the unlock potions to stop you from playing the intended game experience.
-We are trying to bring you the best experience that we can. Your feedback is invaluable to us and your support keeps us going! 💙
-We look forward to seeing how each and every one of your shops looks like once finished. 🥰
-Thank you,
-Playmunch Team
+We are still reading every message, as your thoughts and feedback help us make the game better, but we will start following a 1-week update schedule. That is, we will push more fixes and update the game once a week, unless critical bugs are discovered. 
+As much as we would love to fix and ship everything as fast as possible, having daily updates puts a strain on those of you that have slower internet connections, and it has a higher chance of raising a flag on Windows Smart App, blocking some of you from continuing working on your shops.
+This schedule will also allow us more time to test every change and make sure it reaches you in the best version. So thank you for your patience and understanding! 🫶
+At the end of this week, we are targeting an update for the gamepad and if possible an increase in performance.
+👀 By The Way ...
+If you haven't already, you can jump on our 
+DISCORD 
+to leave us your feedback and ideas, report bugs, chat with us and the community and be the first to find out about new features and play testing opportunities. - 
+https://discord.gg/AvQGHgAxW
+👾
+Also, if you played the game, consider leaving us a review! We're a small team of two people and every review, no matter how detailed, makes a huge difference to us! And if you already did, thank you, it means a lot to us! 💖
+Thank you all for your support and cheers! 💙
+Playmunch team
 
 ---
 
-## 7. Breachway
+## 28. Breachway
 
 - **AppID:** 2118810
-- **Title:** Tactician Update (Experimental)
-- **Published:** 2026-11-14T13:14:26Z
+- **Title:** Patch #37 - The Tactician Update
+- **Published:** 2026-11-19T15:51:45Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/2118810/view/655997268258717761
-- **GID:** 655997268258717761
+- **URL:** https://store.steampowered.com/news/app/2118810/view/690900570100203857
+- **GID:** 690900570100203857
 
 ### Announcement text
 
 Hey everyone, 
-After a couple of long months of hard work, it's time to show you guys what we've been cooking.
+We're happy to announce that 
 The Tactician Update
-is now playable on the 
-experimental branch
-.
-It is probably the largest change to how Breachway's fights play since we launched into Early Access: two sectors of enemies rebuilt from scratch, a new kind of boss reward, two equipment families redesigned card by card, and a star map that lets you plan a route.
-We're done quite done with it yet. That's the point of this post: we'd like you to play it while things can still change, and tell us what works and what doesn't.
-How to access the experimental branch:
-In your Steam Library, right-click 
-Breachway
-and choose 
-Properties
-.
-Open the 
-Betas
-tab.
-Under Beta Participation, select 
-experimental
-.
-Let Steam download the update, then start the game.
+is finally live on the main branch.
+This is Breachway's biggest update since our Early Access launch, so for those who just want the main bullet points, the update contains the following:
+
+Redesigned enemies and bosses:
+Sector 1 and 2 enemies have been redone, making them more distinct.
+
+Enemy auxiliary equipment:
+New enemy equipment that doesn't play any cards, but has a passive effect while active or destroyed, giving you more tactical choices about how to approach a fight.
+
+Doctrines:
+New end of sector rewards meant to give you a power boost, and change up the way you play.
+
+More map information:
+Map nodes on main paths are fully revealed, and you'll now know what sector end boss you will be up against, so you can plan accordingly.
+
+Reworked Hacking and Engineering bay equipment.
+Simpler mechanics for Hacking cards, and upgradable cards for both equipment families
+
+More streamlined tutorial:
+Instead of front-loading everything you need to know to play the game, we now introduce only the basics, and tutorial panels explaining more advanced concepts appear when you encounter them for the first time
+
+More polish and less bugs.
+We've spent the past two weeks adding some much-needed polish to the game, especially in the sound effect and Ui animation department (with more to come). 
+!!! This patch contains a total rework of 32 enemies, 8 elites and 8 bosses, so we expect balance to be initially off. We're going to keep an eye on the combat analytics data, and will push out daily balance patches to address the issues that come up.!!!
+Alright, with that out of the way, let's get into some more details.
 Sector 1 and 2 enemies, rebuilt
-Let's start with the big one. As a lot of you remarked most of the old enemies were the same fight in a different hull: a few weapons, a shield, some numbers that went up. You could beat most of them without ever asking what the ship in front of you was actually doing.
-So we went back to the drawing board, and started again, focused on giving each enemy an identity in terms of mechanics. One main idea per ship that defines its identity, that is readable at a glance, and that you have to play around.
-Sector 3 still has the old roster for now (its boss already got a first pass). It is next in line, and the lessons from your feedback on Sectors 1 and 2 will do a lot to help us rebuild those enemies.
+This was by far the most time-consuming part of the update, and the most important. As a lot of you rightly mentioned, most of the old enemies blurred together in an amorphous 2-weapon 1-shield blob. You could beat most of them without ever needing to think about what the ship in front of you was actually doing.
+We decided to rebuild them with one rule in mind: Each ship has one unique trait that defines its identity, readable at a glance, and something you have to play around.
+The starter enemies (first 3 fights at the start of a run) now each focus on one of the main mechanics: Upgrades, Ongoing effects, Suppression, Blind, etc
+The sector 1 enemies, both regulars and elites, test how well you can read their intent and play around it, while the bosses are the first real test of your deck setup. Each sector boss is now visible on the map from the start (they all have unique names and icons), so you can prepare in advance.
+Sector 2 enemies start testing your build, these are enemies that test your build for a specific weakness: Leaning into a few big hits, a lot of small ones, holding cards for that perfect combo, playing at the edge of overheating, and so on.
+Some enemies have a new piece of equipment: the Field Emitter, which projects an ongoing effect onto 
+your
+ship: Shield cards that give less shield points, Tactical cards that cost more, Heat for every card you discard. Fields are not hacks, so Security does not stop them. Disable the emitter to pause the Field, destroy it to end it.
+What about Sector 3?
+Sector 3 has not been redone so far.
+Its regular enemies and elites are the ones you know, with a few bug fixes. The one exception is the Sector 3 boss, which got a first pass: its Heat Loop hack is now the 
+Resistor Field
+(same effect, you sustain Heat at the end of your turn for each card in your hand), and it now carries aux equipment, like the new enemies (more on that a bit later in the post).
+This means the step from Sector 2 into Sector 3 will feel uneven for now: you go from enemies built on the new rules back to enemies built on the old ones. We decided not to hold the whole update back for that. The Sector 3 redesign is next in line, happening over the next couple of weeks.
+And yes, that also includes the alternate sector 3 bosses.
 Enemy auxiliary equipment and equipment states
-This is the system that makes the new enemies possible, and it's the one we're most curious to hear about.
 Enemy ships can now carry 
 auxiliary equipment
 : small modules that play no cards, but change how the whole ship behaves for as long as they stand (or, for some of them, for as long as they are 
@@ -235,1224 +1050,534 @@ Modules that make the fight worse the longer you leave them alone. A
 Targeting Array
 raises the ship's attack damage every 2 turns. A 
 Target Jammer
-makes another piece of equipment Obscured, so your Precision weapons can't lock on to it. A 
-Deflector
-keeps a weapon Sealed (invulnerable) until the turn before it fires.
-
-Defensive screens.
-A 
-Firewall
-generates Security to block your hacks. 
-Point Defense
-shoots down your missiles. 
-The intended result is to give the players more tactical choices in combat, as opposed to just destroying the weapons or the shield generator.
-Individual enemy equipment pieces can now have multiple states:
-
-Obscured
-: Not targetable by precision attacks, but can still be randomly damaged by area attacks and can be hacked.
-
-Sealed
-: Equipment that can't be targeted or damaged, but can still be hacked
-
-Secured
-: Equipment that can be targeted and attacked, but can't be hacked or disabled via Ion cannons
-
-Empowered
-: Equipment that deals +50% damage on its next attack. Destroying or Disabling the equipment removes the empowered status
-
-Doctrines, a new reward for clearing a sector
-Doctrines are a major upgrade that the player can pick out of 3 options, at the end of the sector.
-They have been designed with the intention of incentivizing the player to adopt a different strategy than the default one, to maximize the bonus granted by the doctrine. We currently have 36 doctrines in the game, for you to discover.
-Hacking, redesigned
-Hacking always had a complexity problem, Security was both used to protect against hacks, and power your hacks. Some cards would spend one security, some would spend all security, some would spend none, they just needed security to be present.
-That was needlessly confusing, so we kept security only as a defensive measure against hacks, and simplified the cards.
-Engineering Bays, redesigned
-The three Engineering Bays were also redesigned, to bring them up to par with the current equipment: a focused library per bay, new cards, upgraded versions, and a full upgrade path. 
-New looks for the Thermal Lance and Industrial Laser
-Two weapons that used to borrow the standard Beam Laser model now have their own.
-Left: Industrial Laser. Right: Thermal Lance.
-End of run stat overview screen
-The run end screen now has a 
-Loadout
-tab that shows the ship you finished with: every piece of equipment with its crew member, its cards and subsystems.
-You also press 
-Save Run Statistics
-. It goes into the new 
-Run History
-tab of the Statistics screen with it
+makes another piece of equipment Obscured, so your Pre
 
 [Content truncated by collector]
 
 ---
 
-## 8. Infinigon
+## 29. Fangs & Faith Solitaire
 
-- **AppID:** 5384320
-- **Title:** Patch: Autopilot freeze fixed, and a real climb in every Dimension
-- **Published:** 2026-11-14T01:20:14Z
+- **AppID:** 3032430
+- **Title:** Fangs & Faith Solitaire is now Free to Play
+- **Published:** 2026-11-19T15:31:06Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5384320/view/685270435597648641
-- **GID:** 685270435597648641
+- **URL:** https://store.steampowered.com/news/app/3032430/view/683019270749159952
+- **GID:** 683019270749159952
 
 ### Announcement text
 
-Fixes
-Fixed a freeze after long Autopilot sessions.
-The gold "Construction complete" notices never disappeared after the run they were earned in, so over hours of Autopilot they piled up on screen until the game froze. They now fade out as intended and are cleared at the start of every run.
-Added safety limits to a few visual effects so the screen can never fill up in very long sessions.
-Balance
-Every Dimension is a real climb again.
-The Codex made later climbs so strong that the whole constellation was bought within a run or two. Constellation prices now rise with each Dimension: ×4 in Dimension 1, ×9 in Dimension 2, and so on, up to ×64 from Dimension 7.
-The screen for a new Dimension now shows its prices.
-Nothing changes before your first Collapse, and prism prices are unchanged.
+Enjoy a solitaire challenge where your cards change colors!
+If you had 🦇Fangs & Faith Solitaire 🕊️ on your Wishlist, or if you're just discovering it, there's never been a better time to give it a try!
+The full game is now 
+completely free to play
+.
+Thank you for supporting the game, and have fun playing!
 
 ---
 
-## 9. Potions Galore
+## 30. Ezaron Defense
 
-- **AppID:** 5079620
-- **Title:** Minor Hotfix 1.0.4
-- **Published:** 2026-11-13T22:32:04Z
+- **AppID:** 1097750
+- **Title:** New Achievements and Endless Leaderboards
+- **Published:** 2026-11-19T13:26:03Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5079620/view/712292033362920191
-- **GID:** 712292033362920191
+- **URL:** https://store.steampowered.com/news/app/1097750/view/684145170657051596
+- **GID:** 684145170657051596
 
 ### Announcement text
 
-Dear apprentices,
-We have apprehended the 3 potions that somehow escaped the shop. 
-They have been reprimanded and put back inside the shop so they can be properly organised.
-Thank you and sorry for your troubles!
-Reset them back to their proper place when you need to!
-Thank you.
+Hello defenders!
+Two new reasons to jump back into Ezaron Defense: five new achievements and Steam Leaderboards for Endless mode.
+Endless Leaderboards
+How many waves can you survive? Endless mode now has Steam Leaderboards, so your best runs finally count for something.
+- One leaderboard for each of the 4 Endless maps.
+- See the global top 10, or switch to Friends and see how you stack up against the people you know.
+- Only your best run counts. A worse run never replaces it, and your global rank is always shown at the bottom.
+- Open them from the new Leaderboards button in the main menu.
+Five new achievements
+- Early Bird: call 10 waves early in a single level.
+- Overkill: win a level where one tower type deals at least 70% of all the damage.
+- Flawless: win a level without letting a single enemy through.
+- Penny Pincher: win a level after spending less than half of all the gold you had.
+- Endless 30: clear 30 waves in Endless mode.
+We also fixed the original sixteen achievements. They now save to Steam reliably, the chapter achievements unlock after the chapter's last level, the stars achievement counts campaign stars, and kills by poison and fire now count.
 
 ---
 
-## 10. Wildsite
+## 31. RadCity: A Post-Apocalyptic Adventure
 
-- **AppID:** 2649120
-- **Title:** Wildsite: v0.611.13
-- **Published:** 2026-11-13T18:40:57Z
+- **AppID:** 4181440
+- **Title:** RadCity is heading to WePlay Expo 2026!
+- **Published:** 2026-11-19T08:14:53Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/2649120/view/696529526775087691
-- **GID:** 696529526775087691
+- **URL:** https://store.steampowered.com/news/app/4181440/view/669508471871242629
+- **GID:** 669508471871242629
 
 ### Announcement text
 
-Small Fixes & QOL Updates
-Wildlife Buffs:
-Snakes, spiders, wasps, and bears now have higher stun resistance and attack more frequently. 
-Wasps:
-Fixed a bug where dead wasps would continue buzzing for ~4 seconds. 
-Jump Puzzle Tweaks:
-Fixed the layout and made it significantly harder to cheese the puzzle by jumping from above. Nice try, though.
-Resource Balancing:
-Added more Sulfur, Iron, and Silica in the starting area. To balance the universe, cave mineral RNG has been slightly nerfed.
-Plasma Tweaks:
-Plasma radiation falloff reduced by 2.7x.
-Crafting Cleanup:
-Temporarily pulled the Throwing Axe from the crafting menu until it's fully implemented. 
-Multiplayer / Netcode (WIP):
-We managed to cut host traffic by ~30-35%, but the desync issue in 3+ player lobbies still persists ( a bit better, though). 
-We strongly recommend sticking to a maximum of 2 players
-for now while we hunt down the root cause.ːsteamsadː I'll be testing and staring at server logs all weekend to prep a deeper fix for next week.
-Known Issue
-Terrain Streaming Bug:
-In some cases, heavy loading might cause your character to spawn 
-before
-the terrain actually generates.
-Workaround:
-The quickest fix is to exit to the Main Menu and reload. If it still happens, jump (Spacebar button) as much as you can to stay over water (in swimming mode), then use the 
-Unstuck
-button in the ESC menu.
-Cheers,
-The Dev Team - Alex & Cosmin
+We’re heading to Shanghai, China, for WePlay Expo 2026!
+At our booth (Anshar Publishing), alongside amazing Polish indie games, you will be able to play 
+Moldwasher 1.1
+and 
+RadCity
+before its official release! Both titles will be ready and playable with 
+Simplified Chinese localisation
+. Don’t be a stranger, we talk in Chinese, English, Polish and possibly some other languages too. Come to say hello, play our games, and ask us anything at booth C04 (
+Games From Poland
+)!
+Games: Moldwasher, RadCity
+Booth: C04 Games From Poland
+Date: 2026.11.21-22
+Place: Hall 2.2, National Exhibition and Convention Center, Shanghai
+No. 333 Songze Avenue, Qingpu District, Shanghai
+See you at WePlay Expo 2026!
 
 ---
 
-## 11. Cold Shelter
+## 32. MR FARMBOY
 
-- **AppID:** 5336500
-- **Title:** Bug fix
-- **Published:** 2026-11-13T17:29:41Z
+- **AppID:** 2795090
+- **Title:** MR FARMBOY is 40% off for Steam's Final Daily Deal 🎁 + MORE
+- **Published:** 2026-11-18T18:00:19Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5336500/view/692025835039753060
-- **GID:** 692025835039753060
+- **URL:** https://store.steampowered.com/news/app/2795090/view/717921532895036600
+- **GID:** 717921532895036600
 
 ### Announcement text
 
-- Fixed a bug regarding the AI movement areas
+Dear 
+Aspiring Farmers!
+I have some nice news to share with 
+you
+.
+40% off for Steam's Daily Deal
+MR FARMBOY is in today's Steam Daily Deal, and it's 
+40% off until December 2nd
+. That's the biggest sale I've ever had, so if you were thinking of getting 
+MR FARMBOY
+, now is the 
+best time!
+https://store.steampowered.com/app/2795090/MR_FARMBOY/
+Community Farm Showcase
+If you haven't played MR FARMBOY yet, maybe I can inspire you to give it a try.
+
+MR FARMBOY DEVELOPMENT
+Thank you all for playing, for your reviews, and for all the feedback you've given me over the course of making MR FARMBOY!
+MrDboy
+MR MAGEBOY, my next game, consider wishlisting it!
+A 
+cozy incremental game
+about an 
+aspiring mage
+opening a 
+Rescue Ranch
+for lost 
+Familiars
+. Gather resources, upgrade your spells, explore biomes, and turn a profit to help your village thrive.
+https://store.steampowered.com/app/4483400/MR_MAGEBOY/
+If you haven't already please leave me a Steam review, it really helps me a lot!
+https://www.twitch.tv/mrdboy
+| 
+Discord
+| 
+X/Twitter
+| 
+Youtube
+| 
+Instagram
 
 ---
 
-## 12. Potions Galore
+## 33. Under the Eye
 
-- **AppID:** 5079620
-- **Title:** Hotfix 1.0.31
-- **Published:** 2026-11-13T16:46:17Z
+- **AppID:** 4339260
+- **Title:** Bucharest Gaming Week and Devlog #3
+- **Published:** 2026-11-18T17:08:39Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5079620/view/712292033362920146
-- **GID:** 712292033362920146
+- **URL:** https://store.steampowered.com/news/app/4339260/view/675137971401261289
+- **GID:** 675137971401261289
 
 ### Announcement text
 
-Dear apprentices,
-Our patching ritual made the Greenhouse unlock potion disappear on 1.0.3.
-We have brought it back!
-It should be back in its proper place now.
-Thank you.
+We are proud to announce that we'll be present at this year's edition of Bucharest Gaming Week, on 21-22 November at Romexpo, Bucharest.
+You can find us at the RGDA booth (G05), alongside other games from Romanian indie developers. A big thank you to the Romanian Game Developers Association for making some room for us.
+You'll get a chance to playtest an early build and give us some feedback and suggestions, as well as have a chat with us about the game. For more info about the event, you can visit: 
+https://bucharestgamingweek.ro/info
+Now for the devlog:
+I added a proper main menu:
+The buttons still need some work though, but i think the background is pretty cold.
+A proper settings menu, with actual settings if you can believe it:
+An ending panel for the day's end:
+This one still needs a little work as well.
+And on top of that, i also:
+-Overhauled the conversation system with the Major. Her text is more dynamic, pauses on dots, puts emphasis on certain words and etc. There are also topics you can unlock after exploring the room. 
+-Overhauled the newspaper. Wrote some new headlines and changed the text to unity TMPs instead of having it baked into the newspaper sprite.
+-Changed up the UI for the interrogation, making it clearer and better to look at.
+-Added some more sounds
+-Fixed some animations for the player and clipping issues
+-Plus some other fixes and polish
+Thanks for reading and hope to see you at BGW this weekend.
+-Vadim
 
 ---
 
-## 13. Potions Galore
-
-- **AppID:** 5079620
-- **Title:** Minor Update 1.0.3
-- **Published:** 2026-11-13T16:30:26Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5079620/view/712292033362920142
-- **GID:** 712292033362920142
-
-### Announcement text
-
-Dear Apprentices,
-We have a few minor changes:
-Reset potions now has a Warning letting the player know all unshelved potions will be reset to prevent unintended reseting of potions on the ground or tables.
-New QoL - Auto opening of the category scroll
-When holding a potion and opening the book, the category scroll automatically opens on the other page. 
-Necessary for new players on puzzle mode.
-Added a toggle in Gameplay settings for this feature. 
-When creating a new save:
-Relaxed mode automatically toggles this to OFF. 
-Puzzle automatically toggles it to ON.
-Added visual and audio cue for unlockable potions to be easier to find.
-Thank you,
-Playmunch team
-
----
-
-## 14. CarSim Racing
-
-- **AppID:** 4689960
-- **Title:** CarSim Racing New Update ver. 1.0.1
-- **Published:** 2026-11-13T13:04:34Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/4689960/view/716795632988193498
-- **GID:** 716795632988193498
-
-### Announcement text
-
-CarSim Racing New Update ver. 1.0.1:
-Optimization improvements.
-You now earn significantly more $ for completing Championships and regular races.
-Added a new legendary meme car.
-Fixed minor bugs and issues.
-
----
-
-## 15. Too Angry to Clean
-
-- **AppID:** 5390660
-- **Title:** What combat looks like in Too Angry to Clean
-- **Published:** 2026-11-13T10:51:02Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5390660/view/744943222106620333
-- **GID:** 744943222106620333
-
-### Announcement text
-
-The game has changed a lot over the past few months. It used to be all about destruction, and now there are undead, waves and bosses, so it needed real combat. Here's what's in it right now. 
-Magic
-There will be nine spells, and eight are already done: fireball, ice grenade, magnetism, telekinesis, lightning, repulsion, triple phantom strike and the nuke. I'm still thinking about the ninth.
-
-Each spell has its own cast animation and its own effect, plus its own stats and its own way of affecting the surroundings. Telekinesis, for example, lets you yank an enemy out of the crowd and hurl it right back in. You can do the same with any object: a house, or your friend in co-op. Lightning is cast from both hands in turn and hits instantly, while the nuke has a huge blast radius but costs a lot to cast. 
-Mana and dash
-Every spell now costs mana. You don't have much at first, but regen grows as your character develops, and so does your mana pool. For dodging I made a dash that works both on the ground and in the air. It eats mana too, but you can cut that cost with upgrades. The heroine is invulnerable during the dodge, like in Dark Souls. 
-Active skills
-There are ten of them at the moment. A couple of examples. "Centrifuge": you take off, spin up and steer your flight, smashing everything and everyone in your path. "Meteor": you drop from above at huge speed and wreck everything where you land. "Boiling Point": for a few seconds all your stats go up, flight is unlimited, and you can tear through everything, roughly like Kratos. "Storm": the heroine rises into the air and lightning strikes in every direction. "Nap Time": a circle appears on the ground; inside it a downed ally gets back up instantly (in co-op), health and mana recover fast, you take less damage, and enemies get bogged down. 
-Synergies
-Neighbouring branches are linked. Say you've upgraded "Chaos" and "Storm". "Chaos" drives nearby enemies mad and they start fighting each other. If the switch is set to "Storm", everyone it hit who survived falls into chaos for 5 seconds. If it's set to "Chaos", anyone left under 20% health after it gets finished off by lightning. 
-Ground and air
-You can fly freely, and there's a separate branch for aerial combat. From above your damage is usually higher and you're more agile, but you can't just hide up there. Skeletons throw bones, mages fire spells, and the first boss (almost done, it'll be in the playtest) can jump up to you at any height, and very fast.
-
-In the end you can build a ground tank, an aerial assassin, a support and so on, and mix branches however you like. In co-op this works especially well, when everyone on the team plays their own way. But there's plenty of room in solo too, and you'll be able to level up almost everything. The main goal I set for myself is to make combat fast and interesting. As a fan of Soulslikes and God of War, I'd never forgive myself if the combat turned out boring.
-
-In one of the next posts I'll write about how the game's economy works, how you earn the in-game currency (by the way, I haven't come up with a name for it yet either) and about difficulty levels. After that we'll talk about the story, which I'm also actively working on right now. It'll be simple, with a couple of interesting twists. But that's still better than no story at all. I'm no Miyazaki, after all, to write great stories on my own.
-
-Oh, and one more thing before I forget: an answer to a frequent question. Why is the game called that? Honestly, it's just a joke about all the cleaning games that have flooded Steam. The original idea was that instead of cleaning up, you cause total chaos, and I think that worked out pretty well.
-
-Thanks everyone for reading!
-
----
-
-## 16. Menes: The Chainbreaker
+## 34. Menes: The Chainbreaker
 
 - **AppID:** 2891970
-- **Title:** Menes: The Chainbreaker is out now!
-- **Published:** 2026-11-13T05:29:43Z
+- **Title:** Update Notes November 18: I am Listening!
+- **Published:** 2026-11-18T08:51:04Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/2891970/view/690899935132910204
-- **GID:** 690899935132910204
+- **URL:** https://store.steampowered.com/news/app/2891970/view/667256672057557085
+- **GID:** 667256672057557085
 
 ### Announcement text
 
-Hey there,
-Are you ready to explore the Prison Realm and free Bastet?
-Are you ready to defeat The Serpent, The Dog, The Cat, The Falcon, The Crocodile and The Manipulator?
-🐦‍🔥 Icarus (your wings) and ⚔️ Daedalus (your trusted sword that gets stronger the more you parry) will help you achieve just that!
-Thank you 
-Iron Pineapple for playing my game and showing it to 2.2million people
-.
-Thank you everyone for the interest shown in this project!
-Hoping you and your dear ones live long healthy days,
+Hi everyone,
+Thank you for playing MENES and for all the feedback since launch, the harsh reviews included. The biggest complaints were about combat: hits that didn't land and button presses that got lost. This update is mostly about exactly that.
+Hit detection
+The sword now hits along its whole swing
+, checked where you actually see the blade. Before, a fast swing could pass through an enemy between two frames, especially at low frame rates.
+Strong, hold and sprint attacks hit what the blade really touches
+, instead of a circle around Menes' feet. No more missing big monsters in front of you or hitting enemies behind you.
+Enemy weapons got the same fix
+, so a fast enemy swing no longer passes through you during a stutter.
+In my tests, melee hits now give the same result at 120, 60 and 30 fps, for Menes and for the ground enemies.
+Lunge and lock-on
+The lunge follows the ground: no more sinking into the sand on slopes or getting pulled back afterwards.
+It starts from the same distance on every enemy, big monsters included, and reaches all the way to their body.
+Attack steps are no longer cut short by uneven ground or a long frame.
+With lock-on, attacks step as far as without it, so a combo started a few metres away connects just as fast.
+Enemies no longer lunge further at low frame rates.
+Controls and combat feel
+Guard, dash and jump now cancel your own attack.
+A dash or jump pressed early in an attack used to get lost.
+An attack, dash or jump pressed during a short hit reaction now happens as soon as the reaction ends, instead of being dropped.
+Fixed attacks sometimes not starting for about 1.5 seconds after a heavy hit.
+The guard drops 0.15 s after you let go of the button (it used to stay up for 0.4 s).
+Blocked hits deal no damage (they dealt 25%). Unblockable attacks are unchanged.
+Parry is more forgiving: perfect parry window 0.26 s (was 0.20 s), parry window 0.46 s (was 0.40 s).
+Added a safeguard against controls staying locked after drinking.
+Bosses and enemies
+Final boss: 12 hits instead of 16 (2 in One-Hit mode).
+Horus and Amat: 10% less health. Horus' standing lightning columns have a smaller contact radius.
+Sekhmet: 10% more health and damage.
+Jumping over a charging monster now works: charges no longer hit you when you are above the monster.
+The giant skeleton wizard on the road to the final boss now gives 10,000 stardust per kill (20,000 in Story), but its orbs hit harder.
+Two enemy spawns removed from the maze.
+Fixes and quality of life
+Faster startup: sound effects now load in the background.
+Tutorial windows can be closed after a quarter of a second (was 3 s). Same for the notice before Amat's portal and the One-Hit notice after the credits.
+One-Hit mode skips the tutorials, and its description now says the helper shadow is off.
+Three new hints from Bastet: after dying at Anubis (near the traps), at Amat and at the final boss (about flying fast).
+The poison water tutorial now shows the golden wind key.
+Pause menu: a scroll counter (n/11) next to the feathers.
+The HUD on/off option is back in OPTIONS > GAME (on by default), and boss intros no longer force the HUD on.
+PC: button prompts follow the device you used last, so a virtual controller no longer shows controller prompts to keyboard players. Steam Deck is unchanged.
+First start: the PICTURE screen could show three white previews.
+Pause menu: clicking between two OPTIONS entries could open QUESTS.
+Starting cave: lights, lamps and traps stayed off when you walked back from a later checkpoint, and the first three checkpoint markers were missing after loading a save.
+Music is a bit louder: +1.5 dB everywhere, +3 dB while exploring and in boss fights.
+All new texts are in all 16 languages.
+Your saves carry over, and the 24 achievements are unchanged.
+I'm a solo developer, so every review and bug report really helps. If something still feels off, tell me in the discussions. Thank you for giving MENES a chance!
 Adrian
 
 ---
 
-## 17. Potions Galore
+## 35. Call of Donuts
+
+- **AppID:** 4158030
+- **Title:** Release delayed
+- **Published:** 2026-11-17T21:48:45Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/4158030/view/680766835970279417
+- **GID:** 680766835970279417
+
+### Announcement text
+
+Our build is still under review by Steam, and the review process is taking longer than expected. Due to the recent massive influx of games submitted to the platform, including the unprecedented surge of AI-generated content, Steam's review queue appears to be significantly overloaded.
+Like many other developers, we are currently caught in this backlog, waiting for our build to be reviewed and approved.
+We want to make it clear that the game is ready on our end, and we are simply waiting for Steam to complete its review process.
+We sincerely apologize for the delay and appreciate your patience, understanding, and support.
+We will announce the new release date as soon as we have confirmation from Steam.
+Thank you for your support, and we hope to see you in-game very soon!
+
+---
+
+## 36. Arcadian Days
+
+- **AppID:** 3610170
+- **Title:** Steam Deck Playable - Arcadian Days
+- **Published:** 2026-11-17T19:42:16Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/3610170/view/678515036155545441
+- **GID:** 678515036155545441
+
+### Announcement text
+
+Hello everyone, just a quick announcement that Arcadian Days has now officially received a playable certification for the SteamDeck! I know some of you were asking about it and i hope it will run well. 
+I do not have a SteamDeck so it is all theoretical, please do let me know how it runs and the best settings. Eventually I hope to get a Steam Deck so i can test the game and make it fully Verified. 
+Thank you, 
+Cal
+
+---
+
+## 37. Potions Galore
 
 - **AppID:** 5079620
-- **Title:** Minor Hotfix 1.02
-- **Published:** 2026-11-12T22:48:14Z
+- **Title:** Hotfix 1.0.6.1
+- **Published:** 2026-11-17T07:07:05Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5079620/view/712292033362919957
-- **GID:** 712292033362919957
-
-### Announcement text
-
-Dear Apprentices
-A small update for you:
-Minor:
-The achievements will now activated on demand instead of with a delay. We hope this improves the experience of gaining them.
-Settings options carousels have been fixed to no longer show arrows if you have reached one end of the list.
-Default Frame Limit changed from Unlimited to 60 - Make sure to change it yourself as well if you have modified it previously. We hope this will reduce some CPU heating concerns we have seen.
-Medium Change:
-The input action for Drop Potions and Unload from basket have been merged.
-Now a single input action named "Drop Potions" will exist for both a single held potion and unloading potions from the basket.
-Side effect: If you have previously rebound the drop keys, you will need to reset your controls and reopen the game, as the input system might not like the missing action.
-We will continue to improve the game in the following days.
-Thank you,
-Playmunch team
-
----
-
-## 18. Menes: The Chainbreaker
-
-- **AppID:** 2891970
-- **Title:** Menes: The Chainbreaker on Steam Deck
-- **Published:** 2026-11-12T17:39:42Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/2891970/view/690899935132910141
-- **GID:** 690899935132910141
-
-### Announcement text
-
-Hi everyone,
-Some of you asked about Steam Deck, so here is where things stand.
-I have been playing Menes on my own Steam Deck and it runs well. The whole game is played with the Deck controls, no keyboard or mouse needed.
-Valve has not tested the game for Deck compatibility yet, so the store page still shows it as Unknown. That only means the official review has not happened yet, not that the game does not work.
-If anything looks or plays wrong on your Deck, tell me in the Steam discussions or on Discord and I will look into it.
-Thanks for playing!
-
----
-
-## 19. Cold Shelter
-
-- **AppID:** 5336500
-- **Title:** Cold Shelter — Gameplay & Story Overhaul
-- **Published:** 2026-11-12T16:27:00Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5336500/view/692025835039752787
-- **GID:** 692025835039752787
-
-### Announcement text
-
-Hello everyone!
-A new update for 
-Cold Shelter
-is here!
-Since launch, I've been watching gameplay videos, reading reviews, and listening to your feedback. This update focuses on making the journey through Cold Shelter feel more natural, immersive, and engaging, with improvements to exploration, story progression, and the pacing of several key moments.
-Here's what's changed:
-Improved Gameplay & Exploration
-Refined gameplay progression
-across several sections, with adjustments to objectives and interactions to create a smoother experience.
-Reworked key encounters
-, including improvements to the early cabin sequences, the bridge encounter, and the radio sequence.
-More freedom to explore
-, with optional clues that can now be discovered at your own pace.
-Expanded environmental interactions
-, making certain moments feel more natural and allowing players greater control over when the story moves forward.
-Story & Horror Atmosphere
-Refined dialogue and storytelling
-to improve character motivations, narrative continuity, and the overall flow of events.
-Improved horror pacing
-, with adjustments to the timing and placement of selected scares to allow tension to build more naturally.
-Smoother scene transitions
-throughout several important moments.
-Clearer objectives and interaction prompts
-to make progression easier to follow without unnecessary confusion.
-Thank you to everyone who has played Cold Shelter, shared feedback, written reviews, or uploaded gameplay videos.
-I hope these changes make your next journey into the snowy forest an even better experience.
-Thank you for supporting my first game!
-— HollowFlame Games
-
----
-
-## 20. Wildsite
-
-- **AppID:** 2649120
-- **Title:** Day 1 Status & Short-Term Roadmap
-- **Published:** 2026-11-12T14:48:27Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/2649120/view/696529526775087259
-- **GID:** 696529526775087259
-
-### Announcement text
-
-Hey everyone!
-Thank you to everyone who jumped into the game on day one! Cosmin and I have been watching your gameplay, reading the feedback, and tracking the telemetry closely.
-To give you a clear picture of what we are working on right now, here is our immediate roadmap for the coming days and weeks.
-Short-Term ROADMAP
-TARGET DATE
-UPDATE
-DETAILS
-TODAY (Live)
-Critical Hotfix
-We already deployed a hotfix today addressing gameplay breaking issue. Restart Steam to ensure you have the latest build.
-NEXT WEEK
-Community Reported Bugs
-We are compiling all the minor bugs reported on the Community Hub. Keep posting them so we can squash as many as possible in this upcoming patch.
-AS SOON AS POSIBLE
-Co-op Desync Fix (3+ Players)
-We are actively investigating a desync issue, found yesterday, that triggers in co-op sessions 3+ players (Host + 2 or more clients). Playing with one friend works smoothly, but we are testing fixes to stabilize 3 and 4 players.
-NOV. 21-22
-BUCHAREST GAMING WEEK
-For our Romanian players, we will be attending BGW 2026. Come say hi!
-DECEMBER
-Holiday Content Update
-Our first content drop. We are preparing a special Christmas update featuring a few mystery seasonal quests, and festive crafting decorations for your base.
-Please keep the feedback coming on the Steam Community Hub. Bob is monitoring your progress, and so are we.
-Cheers,
-The Dev Team - Alex & Cosmin
-
----
-
-## 21. Chip Builder
-
-- **AppID:** 5095670
-- **Title:** Chip Builder now speaks Italian
-- **Published:** 2026-11-12T07:16:32Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5095670/view/693151734943449377
-- **GID:** 693151734943449377
-
-### Announcement text
-
-Chip Builder now comes in Italian (Italiano), next to English, Traditional Chinese, Korean, Japanese, German, French, Spanish, Brazilian Portuguese, Arabic and Hebrew. Every mode is translated: the campaign, Build a Computer and FAB CEO.
-What is translated
-Every screen:
-menus, settings, level briefings, step-by-step guides, test results, tooltips and messages.
-The campaign:
-all 12 chapters and 49 levels, with their stories and test cases.
-Build a Computer:
-every milestone's task and result card, the program panels and the device panels.
-FAB CEO:
-every screen, card, news line, press question and board review.
-The FAB CEO manual:
-every chapter is translated, and every picture of a game screen was taken again from the game in Italian.
-Films:
-the intro, the Chapter 10 film and the FAB CEO tutorial show captions in Italian. The narration stays in English.
-Numbers:
-numbers follow Italian use (1.200, 1,5), and money looks as it does in Italian ($1.6M becomes 1,6 mln $).
-Switching language
-Eleven small round flags sit on the main menu and on the settings page. Click a flag and the game switches at once, even in the middle of a level, and it remembers your choice. The game starts in English the first time you play it. Your saves work in every language.
-Good to know
-Part names, pin names, opcodes and register names stay as they are in every language, because your circuits and programs use them.
-The names of people, companies and towns in FAB CEO stay as they are in English.
-Thank you for playing. Tell us in the discussions if a translation reads oddly: we fix every report.
-
----
-
-## 22. Potions Galore
-
-- **AppID:** 5079620
-- **Title:** Minor hotfix 1.01
-- **Published:** 2026-11-11T23:20:22Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5079620/view/712292033362919630
-- **GID:** 712292033362919630
+- **URL:** https://store.steampowered.com/news/app/5079620/view/712292033362921012
+- **GID:** 712292033362921012
 
 ### Announcement text
 
 Dear Apprentices,
-A small update to improve first time user experience and fixing two typos.
-Updated "Karmic Joke" and "Pirate's Curse" descriptions to fix a typo.
-Repositioned Stair unlock potion to better follow the natural game flow. (existing saves won't be affected unless Reset is used).
-Updated Main Menu Continue button to not show up in main menu unless you actually picked up a potion. It was unintentional to be available on a fresh account.
-New players will not go through the normal flow of - New Game -> Game mode select.
-Thank you, we will continue to push updates in the following days!
-
----
-
-## 23. Exil Island
-
-- **AppID:** 4131390
-- **Title:** Nights got dark, the weather got opinions, and the cartel built a Prison
-- **Published:** 2026-11-11T20:53:57Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/4131390/view/684144535690805507
-- **GID:** 684144535690805507
-
-### Announcement text
-
-Your flashlight helps you see at night. It also helps the cartel see you.
-Here's what I've added to Exil Island since October.
-Night in October, and now.
-Nights are dark now
-Fires, lamps and fire barrels light the island in warm pixel steps, walls cast shadows, searchlights sweep the watchtowers and floodlights mark the soldier camps. Flashlights are loot now. Turn one on and you can see. So can everyone else.
-The weather has opinions
-Rain, puddles, storms with lightning, cloud shadows, morning mist and the odd sea fog.
-The cartel got smarter, and bigger
-New soldier brains, lookouts who run for the siren, snipers, breachers, grenadiers and heavies. And the Prison: a new high-threat place with cartel dogs and the Warden. Bring friends.
-Living off the land
-Fish at the sea and the ponds, set a Fish trap, grow food in a Planter box. Food spoils now, and some ponds are dirty. Boars live around the Farmstead, and they charge.
-Also new
-Cartel contracts and keys, roofs over your base, a timing ring when you harvest, trees that fall over when you cut them, new hit effects, fireflies, sunbeams in the forest, a turquoise sea with rolling waves, roadside ruins and a new logo.
-Next up
-Solo mode, so you can keep an island for weeks.
-
----
-
-## 24. Verse Surf
-
-- **AppID:** 1315390
-- **Title:** Anniversary Contest & Bonus GIVEAWAY
-- **Published:** 2026-11-11T18:55:50Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/1315390/view/694277634850291904
-- **GID:** 694277634850291904
-
-### Announcement text
-
-6 Years of Verse Surf Music Trivia
-Join us on 
-19 November 2026 at 8:00 PM Bucharest time (18:00 UTC)
-for a night of live music trivia on Discord! Play Verse Surf on 
-Aldana’s
-or 
-xVampee’s
-Twitch stream, then make sure you join our 
-Discord Channel
-for the final round. 
-We will play it on a special Gameplay Stage with the finalists from the 2 Livestreams. Top 4 from Aldana's Team and top 4 from xVampee's Team. 
-The winner of the game takes home a Verse Surf tote bag, round stickers, and a mystery gift. 
-And if you did not get the chance to play, just stay until the end for a chance to win the 
-Bonus Giveaway for our dear audience
-.
-Watch live on 
-Aldana’s Twitch
-or 
-xVampee’s Twitch
-, join the 
-Verse Surf Discord 
-for the final round, and follow 
-Verse Surf on social media
-for event updates. Find all the links at the bottom. 
-DISCORD
-
----
-
-## 25. Desktop Factory
-
-- **AppID:** 4826820
-- **Title:** Patch 0.91
-- **Published:** 2026-11-11T18:55:50Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/4826820/view/679639030033291646
-- **GID:** 679639030033291646
-
-### Announcement text
-
-Hello Capytalist,
-We are setting our demo back to normal after the Next Fest version. Thank you all so much for playing and giving great feedback! The normal demo version is limited to one planet and just the first couple of GVL upgrades.
-We are doing this in preparation for our launch date of January 8th, 2027!
-If you can't wait that long to mine the galaxy, jump into our 
-Discord
-and ask to be a part of the beta testing!
-Quality of Life and Additional Settings
-There is now a setting that will make holding the mouse continually press for you, pressing once every 0.3 seconds. 
-This will be ON by default, but you can turn it off in the new Settings tab if you'd like. We added it based on feedback around RSI easing, but also thought most players would like the option to not spam click as much.
-Pressing Spacebar (configurable in hotkey settings) will apply a click under your cursor for valid repeatable actions 
-(craft, for instance).
-Main Menu will now turn on automatically after a short delay. There is also a setting to make that delay instant.
-General Changes
-Reduced the chance of Volthera deposit spawning, while also adding another guaranteed spawn to even out the variance between runs.
-Smoothed out the chance of resource node spawning to prevent rare cases where a certain resource would not spawn enough or, if you were very unlucky, none at all.
-Monazite ore and halite ore were affected the most.
-Smart splitter filter icons now have a background and will show in Alt mode.
-The end of planet display can no longer be dismissed by clicking off the panel. Now you need to click dismiss or go to meta technology to close it.
-People finished a dig and instantly had the panel disappear. You can also get that panel back by clicking on the capybara wheel once a dig is complete.
-Normal basic wreckage (the rock one that gives copper and iron ore) now requires 2 clicks vs 3. Slightly increased other wreckage type click amounts.
-Reduce early game clicking requirements but still keeping so work later.
-Building Changes
-Thermal Power Plant Tier 2 now gains additional power for every tile that is heated and is not capped at 8 heated tiles.
-Molten Salt Reactor base power increased from 900 to 1500. (the value that upgrades modify) 
-We felt that the complexity of getting it working didn't have the payoff it should have. We will be looking at this further as we get more feedback
-3D Printer cost of printing items increased from x1.5 to x2 to the base cost of items
-Just reducing its power to skip complex production chains more effectively.
-EAT converter now has a popup with the amount of EAT gained from sinking that item. The 10% bonus is properly applied now with fractional EAT applying accumulating until the next whole value
-Before, low EAT value items entering the converter would produce much higher values than intended.
-Duplicator Volthera cost increased from 5 to 10.
-Tech Node Changes
-Duplicator unlock now requires Thermal Plating and a Control Actuator (as they are required to build it). EAT cost increased from 35k to 45k.
-Recipe Balance Changes
-We've rebalanced 17 recipes across the mid and late game. Some key components now take longer to make, but many late-game recipes need fewer ingredients overall. The balance comes from wanting to reduce the insane number of machines required to produce late game items to a more reasonable number (still a lot).
-Note: we want to limit the number of times we change recipes, to reduce disruption to factory layouts.
-Assembler Tier 2
-Rotor: 4 Copper Sheets (was 2), 60s craft time (was 30s), 2/min (was 4/min)
-Steel Frame: 2 Steel Beams (was 4), 30s craft time (was 60s), 4/min (was 2/min)
-Gear Assembly: 10 Iron Gears (was 15), 2/min
-Smart Motor: 12 Circuits (was 6), 4 Motors (was 2), 120s craft time (was 60s), 0.5/min (was 1/min)
-Mechanical Frame: 8 Steel Frames (was 4), 4 Gear Assemblies (was 8), 0.5/min
-Assembler Tier 3
-Control Actuator: 16 Copper Sheets (was 4), 120s craft time (was 60s), 0.5/min (was 1/min)
-Fuel Salt Blend: 1 Control Actuator (was 2), 1/min
-Extraction Module: 1 Motor (was 2), 2/min
-Flux Core: 4 Thermal Plating (was 2), 20 Industry Magnets (was 10), makes 2 (was 3), 120s craft time (was 20s), 1/min (was 9/min)
-Chemical Plant
-Thorium Salt / Uranium Precursor: 1 Reduced Monazite (was 2), 10 Processed Halite (was 20), 1/min each
-Processed Uranium: makes 2 (was 1), 2/min (was 1/min)
-Fuel Salt Blend: 1 Processed Uranium (was 20 Processed Halite), 60s craft time (was 12s), 1/min (was 5/min)
-Magnetic Extraction Unit: 1 Extraction Module (was 2), 20/min
-Industry Magnet: 3 Neodymium (was 15), 12 Iron Ingots (was 20), 5/min
-Refinery
-Processed Halite: 6s craft time (was 12s), 10/min (was 5/min)
-Special Buildings
-Amplifier: 40 Magnetic Extraction Units (was 120), 1 Flux Core (was 3) per 60s cycle
-Auto Miner: 1 Extraction Module per 60s (was 30s), 1/min consumed (was 2/min)
-EAT Value Changes
-We've rebalanced how much EAT items are worth. Most crafted items are now worth more, and a fe
-
-[Content truncated by collector]
-
----
-
-## 26. Terraformer Wars
-
-- **AppID:** 4866890
-- **Title:** Yet Another HUGE and final Demo update :)
-- **Published:** 2026-11-11T16:26:34Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/4866890/view/679640936065532031
-- **GID:** 679640936065532031
-
-### Announcement text
-
-Hey Commanders,
-We have so many news for you, along with another HUGE update on the Terraformer Demo.
-Where to start?
-Due to some internal differences, I had to change my partner for this project. 
-Firepath Games will now be my official partner for 
-Terraformer Wars
-; some of you may know them since we also work on 
-TD Fade To Dark
-together.
-Ready for the juicy part, Commander?
-As a start, the entire game got a huge facelift in terms of QOL, polish, and other improvements that apparently were not possible until now.
-Here is the list of new stuff:
-+ QOL:
-When you open the settings menu within the game the background now becomes more darker
-+ QOL:
-Setting menu cannot be opened anymore on top of other critical menus
-+ QOL:
-tooltip background adjusted so now the text is more visible and easy to read
-+ QOL:
-reset achievements button will not open a confirmation box for saftey instead of immediately resetting achievements
-+QOL:
-on tooltips of achievements, now the prestige reward is highlighted with a different color
-+ QOL:
-weapons from deployment screen now display their category accordingly
-+ QOL:
-added drag & drop mechanic during terraformer logistic management
-+ QOL:
-added permanent display of terraformer behaviour under its slot for better evaluation of battlefield
-+ QOL:
-display slot number on empty terraformer slots 
-+ BUG:
-terraformer lvl 3 and above now leave tire tracks on the ground too
-+ BUG:
-some shooting SFX did not work
-+ BUG:
-sounds are now more polished
-+ BUG:
-terraform % progress bug from mission select
-+ BUG:
-shop progression is now fixed
-+ BUG:
-multiple shield visual bug
-+ BUG:
-shader for menu transitions fixed
-+ BUG:
-lots of old code rewritten cause it was causing troubles
-+ BUG:
-smoke from turrets is now only coming after the turret actually shoots
-+ BUG:
-some other small bugs and glitches fixes
-+ POLISH:
-added dust effect in environment
-+ POLISH:
-better visual collision effect when projectile hits forcefields
-+ POLISH:
-shine polish effect on HP bar
-+ POLISH:
-performance improvements
-+ POLISH:
-shaders polish for the game to be more visually brighter
-+ POLISH:
-scene lights polish
-+ POLISH:
-player terraformer dynamic light effect boosted
-+ POLISH:
-weather effects polished 
-+ POLISH:
-empty shells are now thrown randomly from turrets for a more organic feel
-+ POLISH:
-added god rays effect on specific time of day
-+ POLISH:
-environment tiles visual improvements
-+ POLISH
-: add achievement with quick link for Firepath games, my new partner for this project
-+ POLISH:
-added shine effect and numbers on empty terraformer slots so they are more visible
-+ POLISH:
-some other small polish 
-+ BALANCE:
-shield regen rebalanced
-+ BALANCE:
-now multi-rockets; if target gets destroyed sooner they will hunt down other targets not just disappear
-+ BALANCE:
-some other small balance adjustments
-+ 
-EXTRA:
-all screenshots from store page updated
-Now that the Demo is in its final state, here is some of the stuff we plan for the full version:
-- CONTENT:
-normal planet more gameplay time(more waves)
-- CONTENT:
-normal planet unique visual vibe
-- CONTENT:
-normal planet Boss
-- CONTENT:
-hard planet more gameplay time(more waves)
-- CONTENT:
-hard planet unique visual vibe
-- CONTENT:
-hard planet Boss
-- CONTENT:
-nightmare planet more gameplay time(more waves)
-- CONTENT:
-nightmare planet unique visual
-- CONTENT:
-nightmare planet Boss
-- CONTENT:
-for the new planet difficulties, we plan to add Aircraft combat, special turrets that spawn airplane squadrons
-- CONTENT:
-for the new planet difficulties, we plan to add anti-aircraft turrets
-- CONTENT:
-more weather types custom for each planet(difficulty) 
-- QOL:
-save / load game
-- QOL:
-localization in some languages
-- POLISH:
-Steam achievements
-- BALANCE:
-polish balance
-For live chat with us you can join our Discord here: 
-https://discord.gg/RtwrxW6cpZ
-And for support, you can drop us a follow on our YouTube channel to stay updated with all future news from our studio:
-https://www.youtube.com/@16bitnights/videos
-
-Commander, the Terraformer Machines await your orders!
-
----
-
-## 27. Potions Galore
-
-- **AppID:** 5079620
-- **Title:** THE POTION GALORE SHOP IS OPEN!
-- **Published:** 2026-11-11T16:09:46Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5079620/view/712292033362919512
-- **GID:** 712292033362919512
-
-### Announcement text
-
-Dearest Apprentices,
-We are very thankful you have been here with us thus far on our 5 month long journey.
-What started as a challenge, has become what we hope is a wonderful narrative experience on top of cleaning and organising.
-We invite you to sort all of our pretty potions and discover all we have hidden within.
-Known issues 
-(That we will address moving forward)
-Partial Gamepad support:
-Full support for Gameplay!
-No remapping gamepad input at launch (might come later based on demand)
-Partial Menu navigation
-- Settings menus and the Game mode selection popups require mouse input.
-
-Major Concerns:
-Some laptops configurations have reported excessive core temps and throttling, resulting in stuttering even if FPS is above 60.
-We recommend limiting the Frame Rate to 60 and letting us know if it helps.
-An investigation is ongoing on this topic.
-The left Encyclopedia page - Hovering entries sometimes cause a stutter / fps drop - Under investigation.
-Mouse & Keyboard Remapping:
-1. Cannot rebind wheel mouse buttons (scroll up, down, or wheel press) 
-2. Not all keyboard keys are visually supported. 
-We will support more based on demand. 
-Rebinding should work even if the key doesn't show up
-Minor:
-Top floor lever rotates weirdly.
-We will continue improving the game, and adding fixes, quality of life improvements, and maybe more?!
-Join us in the Steam Community forums to share feedback and bugs you find and discuss the game.
-Have fun sorting and reading!
-Thank you,
+Due to our eagerness to fix undesirable potion placement, we have blocked the access to some corner 3 shelves on the main floor above the lobby by mistake.
+We are bringing you this hotfix to rectify that.
+We still have the minor issue of getting prompts in some unwanted placed, but we will fix that in a future update this week.
+We apologise to those who were blocked from finishing the game. You should be able to do it now!
+Thank you for your patience!
 Playmunch team
 
 ---
 
-## 28. Wildsite
+## 38. Battle Planes Multiplayer
 
-- **AppID:** 2649120
-- **Title:** Wildsite Launches, November 11
-- **Published:** 2026-11-11T00:29:59Z
+- **AppID:** 3373790
+- **Title:** What's new in Battle Planes 7.42
+- **Published:** 2026-11-16T23:01:38Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/2649120/view/705536633917669378
-- **GID:** 705536633917669378
+- **URL:** https://store.steampowered.com/news/app/3373790/view/708914425087656980
+- **GID:** 708914425087656980
 
 ### Announcement text
 
-Hey everyone!
-The wait is officially over. We received build approval from Valve today, and the Early Access launch is officially locked in for tomorrow!
-🚀 Launch Time
-Wildsite releases tomorrow, 
-Wednesday, November 11, 2026, at 10:00 AM PT
-.
-Here is what that looks like across key time zones:
-Pacific Time (PT):
-10:00 AM
-Eastern Time (ET):
-1:00 PM
-UTC:
-6:00 PM
-Central European Time (CET):
-7:00 PM
-Eastern European Time (EET):
-8:00 PM
-🏷️ Pricing & Launch Discount
-As promised, here is the pricing structure at launch:
-Base Price:
-€17.99 / $17.99 USD
-Launch Discount:
+- Recent games list fixed, now full screen with one game per line
+- Match history shows one match per line
+- Leaderboard fixes: all boards load again, longer list
+- Small layout fixes in Settings and the lobby
 
-17% OFF
-during our first week in Early Access!
-🛠️ What Happens After We Hit the Button?
-Cosmin and I will be at our desks watching the launch, reading your feedback on Steam Discussions and Discord, and standing by to roll out rapid fixes if any unforeseen bugs surface. 
-Thank you all for sticking with us through the queue delay. Your support, patience, and encouraging comments over the past week kept our spirits high.
+---
+
+## 39. Bun G Bop
+
+- **AppID:** 4303400
+- **Title:** Interactable Button Hot Fix
+- **Published:** 2026-11-16T21:52:53Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/4303400/view/672885536621332130
+- **GID:** 672885536621332130
+
+### Announcement text
+
+Fixed a bug that could soft lock progress by preventing buttons from activating their connected object. Mash the buttons a million billion times and let us know if it breaks by posting in our community hub o7
+What's green and has wheels?
+
+---
+
+## 40. Potions Galore
+
+- **AppID:** 5079620
+- **Title:** Minor Update 1.0.6 & Discord Server
+- **Published:** 2026-11-16T20:02:29Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/5079620/view/712292033362920547
+- **GID:** 712292033362920547
+
+### Announcement text
+
+Dear apprentices,
+We have updated the game mode selection texts to be a bit more clear of what you get by playing either mode.
+We have noticed that in some edge cases, the potions could still be placed in unintended locations. We have done another set of collision improvements. 
+A first version of a debugger tool has been pushed, activatable via launch command arguments. We will use it for now to debug a community bug about category achievements.
+We also have a discord now! 
+Feel free to join and chat with your fellow apprentices! 
+https://discord.gg/KYDqYVecgW
+Thank you,
+Playmunch Team
+
+---
+
+## 41. Bun G Bop
+
+- **AppID:** 4303400
+- **Title:** Bun G Bop is OUT NOW
+- **Published:** 2026-11-16T19:29:13Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/4303400/view/672885536621332112
+- **GID:** 672885536621332112
+
+### Announcement text
+
+18 months later and BUN G BOP is out. This game was originally supposed to be a 6 week ezpz burn out recovery game until we completely pranked ourselves and made a full version for steam.
+This is our first game on Steam but our 9th game as a studio. You can take a peek at our past games here: 
+https://groundwater.itch.io/
+they're all free as most of them were game jam games.
+
+---
+
+## 42. Wildsite
+
+- **AppID:** 2649120
+- **Title:** Wildsite: v0.611.16 Performance & Fixes
+- **Published:** 2026-11-16T19:18:12Z
+- **Author:** (not provided)
+- **URL:** https://store.steampowered.com/news/app/2649120/view/696529526775088084
+- **GID:** 696529526775088084
+
+### Announcement text
+
+Hey everyone,
+Thank you so much for jumping into Wildsite since our Early Access launch and for all the feedback, bug reports, and patience over the last few days!
+We've been working hard on our top priority: stabilizing co-op sessions for 3+ players. With this update, we've significantly reduced host CPU overhead, cut down network traffic, and resolved the major desync issues affecting 3+ player lobbies.
+⚡ Performance & Online Co-op
+Host CPU Optimization:
+Improved host CPU performance by ~30% in sessions with 3+ players
+Network Optimization:
+Reduced overall network traffic by 15%
+Desync & Stability:
+Fixed desync issues occurring with 3+ players and improved general host stability
+Enemy Awareness:
+Moved enemy awareness calculations to the server to fix inconsistencies on client side
+Resource Nodes:
+Optimized plasma node movement on rocks and trees in 2+ player sessions
+Spatial Audio:
+Resource Node sounds now properly scale with distance (no more phantom "alien" audio across the map in multiplayer)
+Quality of Life (QOL)
+Inventory Shortcuts:
+Added a 
+Take All
+hotkey, plus a new 
+Place Stacks
+button and hotkey for faster loot management
+Multitool:
+Updated the multitool trail with a fresh visual design when moving aim
+🐛 
+Fixes & Adjustments
+Resource Duplication:
+Fixed a bug where resources could duplicate when clients were 1km+ away from the server's active awareness zone
+Bob's Dialogue:
+Fixed a quest trigger that caused Bob to talk endlessly. He finally took a breath.
+Crafting:
+Tier 2 Plasma Attachment can be crafted
+Movement:
+Players can no longer sprint while aiming down sights
+Visuals:
+Fixed the placement preview for pillows
+We didn't want to hold back these critical performance and multiplayer fixes any longer, so we're pushing them live now. Another update is already in the works for the coming days to address additional community-reported bugs and feedback.
 Cheers,
 The Dev Team - Alex & Cosmin
 
 ---
 
-## 29. Verse Surf
-
-- **AppID:** 1315390
-- **Title:** New domain & a new method to create your playlists
-- **Published:** 2026-11-10T18:29:29Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/1315390/view/706662168684135494
-- **GID:** 706662168684135494
-
-### Announcement text
-
-Verse surf is moving to a new home
-https://versesurf.tv
-which should be more familiar to party game veterans 😉.
-An easier way to create playlists
-Now there is an easier way to create playlists using the new autocomplete feature, which also allows you to do it while hiding the actual answers, so that you can enjoy playing your own playlists later:
-P.S. We're planning a big event and giveaway on our 
-discord 
-in the following weeks. Stay tuned 🏄
-
----
-
-## 30. Frontline: Afrika Korps
-
-- **AppID:** 4076070
-- **Title:** v1.0.5
-- **Published:** 2026-11-10T17:38:08Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/4076070/view/676262871030564223
-- **GID:** 676262871030564223
-
-### Announcement text
-
-V1.0.5 Update – Quality of Life, Options & Balancing
-Hey everyone!
-Patch 1.0.5 is here with a bunch of quality-of-life improvements, new options, bug fixes, and balancing tweaks.
-New Options
-Game Speed Control
-– Adjust the overall game speed to your preference (Key 1,2,3,4 or +/-). You can slow time, offer commands and speed back up. Some of you asked for this option so here it is.
-Expanded 
-Camera Controls
-Improved 
-Movement Controls
-Improved Zoom controls
-Quality of Life
-Various QoL improvements and small tweaks to make the game feel smoother
-Balancing & Bug Fixes
-Balancing adjustments
-Numerous bug fixes and general stability improvements
-Thanks for playing and for all the feedback!
-Enjoy the update.
-
----
-
-## 31. Glitch Hunt
-
-- **AppID:** 1966400
-- **Title:** Public DEMO:// 05. SERA
-- **Published:** 2026-11-10T15:49:13Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/1966400/view/681892370646565948
-- **GID:** 681892370646565948
-
-### Announcement text
-
-Hey crew! 
-We have updated the demo to showcase our new planet, the plant planet Sera! 
-Alongside the new planet to explore, you’ll get to fight and hack new bots and turrets, dodge new traps, and meet some cool new NPCs with side quests. 
-There's a devlog all about Sera up on 
-YouTube
-right now if you want to see the planet in action. 
-A quick heads-up: The demo will only be live now until the 30th November, then we will be taking it down so get in there while you can!
-If you have any feedback or would like to come and chat to the team, 
-join us on discord
-!
-We hope you enjoy the new demo!
-- George and Tibi
-
----
-
-## 32. Grim Heart: Bleak Laments
-
-- **AppID:** 3985790
-- **Title:** 0.0.3.2 - Off-Hand Weapons System Introduction
-- **Published:** 2026-11-10T09:54:07Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/3985790/view/715669367853941529
-- **GID:** 715669367853941529
-
-### Announcement text
-
-Grim Heart: Bleak Laments | Update v0.0.3.2
-Hemwick gets another round of improvements!
-Among the additions, the platforming has been improved, wall sliding/jumping has been adjusted for better control, a new system which allows Hemwick to wield off-hand weapons has been introduced and ammo count is here as well, so make your bullets count! These changes are part of an ongoing effort to make traversal and combat feel more responsive and fluid.
-But there's more than just movement and combat improvements. This update also brings changes across several areas of the game, including world design, enemies, visuals, UI/UX, audio, and bug fixes.
-Lots of thanks to everyone following the development and supporting the project. Every bit of feedback helps shape what Grim Heart will eventually become.
-More updates coming soon! 💀🤍
-Grim Heart: Bleak Laments
-Changelog | v0.0.3.2
-Start Date: 28th of October, 2026
-⚔️ Gameplay & Combat
-* Hemwick now automatically climbs up a ledge when the UP/Jump button is held.
-* The downward speed of wall sliding has been increased.
-* Hemwick can now move freely while wall-jumping.
-* While wall-hanging, Hemwick can now leap towards the same wall when the jump button is pressed, instead of always jumping in the opposite direction.
-* Wall jump height has been increased.
-* Players can now sway the camera UP/DOWN/LEFT/RIGHT using directional input.
-* The Equipment and Skill Tree screens are now accessible only when resting at a checkpoint.
-* The resting screen has been introduced.
-* The off-hand weapon system has been added.
-* A new off-hand weapon has been added: the Rusty Revolver.
-* A bullet ammunition counter has been added.
-* Simple bullets now deal 8 damage instead of 12.
-* Enemies that use firearms now have a chance to drop bullets upon death.
-* Barrels now have a 5% chance to drop bullets when broken.
-* Mimic chests can now drop bullets.
-* The Heal/Restore Mana animation has been sped up.
-* Dread Skulls now despawn after 30 seconds.
-🗺️ World & Level Design
-* Two new checkpoints have been added to the tutorial area.
-* One gate has been removed from the tutorial area.
-👹 Enemies & Bosses
-* Regular enemies' maximum health has been reduced.
-* One bat enemy has been removed from the tutorial area.
-* Marksmen now spawn with their rifles loaded.
-🎨 Art & Visuals
-* Hemwick's wall jump animation has been changed.
-* A damage effect has been added to Oswald's health bar.
-* Resting animations have been added.
-* Oswald's fire effect has been enlarged to cover his entire sprite.
-🖥️ UI & UX
-* Volume sliders in the Options menu can now be selected directly, removing the need for an additional button selection.
-* Options and Character Menu tabs can now be switched using device input.
-* The hover effect on equipped weapon icons has been improved.
-* The heart UI animations have been improved when opening and closing the Character Menu.
-* Line spacing in found documents has been increased for better readability.
-* The hover/focus effect on charm icons in the charm equipping screen has been changed.
-* The Controls screen layout has been updated.
-* Only the Map and Journal screens are now accessible through the Character Menu. The Equipment and Skill Tree screens can only be accessed when resting at a checkpoint.
-* Oswald's health bar Z-index has been adjusted.
-* The held weapons UI has been reintroduced.
-* Additional rebindable actions have been added to the Controls screen.
-🔊 Audio
-* A sound effect now plays when the player attempts to shoot or reload without having any ammunition.
-🐛 Bug Fixes
-* Fixed an infinite barrel spawning bug in the tutorial area that could cause the game to crash.
-* Fixed a bug that caused Hemwick to spawn with only 1 health and 1 mana after loading a save from a checkpoint that does not replenish them.
-* Fixed a bug that caused Hemwick's collision shape properties to remain unchanged after rolling off a ledge.
-* Fixed a bug that prevented the camera from updating when Hemwick was pushed out of a room by an enemy.
-* Fixed a bug that caused tabs to switch when rebinding Q or E in the Controls screen.
-* Fixed an issue with the wall jump dust particles displaying incorrectly.
-* Fixed a bug that allowed Reavers to take damage while blocking.
-* Fixed an issue with particles for certain dropped weapons displaying incorrectly.
-* Fixed a bug that prevented Hemwick from dying when touching ceiling-mounted impaling spikes.
-⚠️ Known Issues
-The following issues are currently known and may be addressed in future updates:
-* Blood particles have incorrect Z-index values in certain areas.
-* Some enemies slide uncontrollably when hit just before attacking.
-* Some enemies exhibit movement glitches when interacting with pushable objects, such as barrels.
-* Occasionally, enemies remain idle instead of playing their death animation.
-* Hemwick's sprite briefly becomes invisible after entering the air-attack state when there is only a small gap between him and the floor.
-* Players and enemies cannot die
-
-[Content truncated by collector]
-
----
-
-## 33. Infinigon
-
-- **AppID:** 5384320
-- **Title:** Patch: late-game fusion, a live Automaton, and easier facets
-- **Published:** 2026-11-09T23:03:45Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5384320/view/674011071215829749
-- **GID:** 674011071215829749
-
-### Announcement text
-
-Fixes
-Fusion works all the way to the end again.
-Once you owned the Nonagon, every shape that spawned was too big to fuse with any other, so fusion stopped completely. Small shapes now keep appearing in the late game, and the big ones absorb them all the way up to the Dodecagon.
-Built, Not Bought
-can now be earned. It was impossible before.
-Tessellation
-now does what it says: shapes fuse the moment they touch, and it brings in more small shapes for them to fuse with.
-Late-game Constructions that ask you to fuse shapes can be completed again.
-Every Star in the Sky
-now counts Autopilot and Theorems when the Codex keeps them for you.
-The Automaton's purchases apply immediately.
-Upgrades it buys during a run used to wait until the next run. Now they take effect at once.
-New
-Refraction
-, a new constellation node near Prism Yield, unlocked with the Nonagon. Each level gives more prisms, and the bonus grows in every Dimension.
-Balance
-Forging facets is much cheaper over time.
-The price now climbs far more slowly, so a level V facet is realistic. Existing saves get the new prices right away.
-
----
-
-## 34. Giblings
-
-- **AppID:** 5025950
-- **Title:** v1.2.2
-- **Published:** 2026-11-09T19:13:12Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5025950/view/719047067319665461
-- **GID:** 719047067319665461
-
-### Announcement text
-
-CPU/GPU improvements. There were some Radeon users who noticed FPS dip during heavy terrain destruction, so this release fixes that. 
-Made the Spider Queen a bit meeaner and made her ultimate ability with the grand spider web extend out 1,500 pixels through open space.
-
----
-
-## 35. Zoria: Age of Shattering
-
-- **AppID:** 1159090
-- **Title:** Anshar Publishing Sale is now LIVE! ✨
-- **Published:** 2026-11-09T18:04:00Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/1159090/view/670633209306808570
-- **GID:** 670633209306808570
-
-### Announcement text
-
-Hello!
-Anshar Publishing Publisher Sale has just started
-and our games are on sale at up to 80% off! 🔥 Explore recently released and updated 
-Sigilfarer: A Dice-Rolling Roguelite
-, re-run with chillout lo-fi beats and new content 
-Moldwasher
-, or grab any other game on sale! 🎁 
-Don't forget to add 
-RadCity: A Post-Apocalyptic Adventure
-to your wishlist, the newest title in our portfolio! ☢️
-🎲 Sigilfarer: A Dice-Rolling Roguelite 1.2.0 is now available! 25% off
-https://store.steampowered.com/app/2436870/Sigilfarer_A_DiceRolling_Roguelite/
-🍣 Moldwasher 1.1 is now available! 25% off
-https://store.steampowered.com/app/3688130/Moldwasher/
-☢️ RadCity: A Post-Apocalyptic Adventure - add to Wishlist!
-
-https://store.steampowered.com/app/4181440/RadCity_A_PostApocalyptic_Adventure/
-👀 Whispers of the Eyeless 35% off
-https://store.steampowered.com/app/2523890/Whispers_of_the_Eyeless
-🦖 Coridden 45% off
-https://store.steampowered.com/app/1656930/Coridden/
-🕊️ Liberté 75% off
-https://store.steampowered.com/app/1590160/Liberte/
-⚔️ Zoria: Age of Shattering 60% off
-https://store.steampowered.com/app/1159090/Zoria_Age_of_Shattering/
-✨ Weakless 75% off
-https://store.steampowered.com/app/1072620/Weakless/
-🤖 Bytebond 40% off
-https://store.steampowered.com/app/1952690/Bytebond/
-🪄 The Last Show of Mr. Chardish 75% off
-https://store.steampowered.com/app/1164060/The_Last_Show_of_Mr_Chardish/
-🔫 Detached: Non-VR Edition 80% off
-https://store.steampowered.com/app/848410/Detached_NonVR_Edition/
-🪐 Detached 70% off
-https://store.steampowered.com/app/436230/Detached/
-💥 Telefrag VR 75% off
-https://store.steampowered.com/app/916100/Telefrag_VR/
-🎁 Anshar Publishing Bundle
-https://store.steampowered.com/bundle/86805/Anshar_Publishing/
-
----
-
-## 36. Pibcremental
-
-- **AppID:** 4573090
-- **Title:** 09/11/2026 1.1.02 hotfix
-- **Published:** 2026-11-09T15:49:37Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/4573090/view/671759271402144269
-- **GID:** 671759271402144269
-
-### Announcement text
-
-This update fixes several small issues related to the 1.1 update we launched a week and a half ago:
-Fixed an issue where zooming being too harsh in the tutorial
-Fixed an issue where the tutorial showed a bulk selector without relevance, causing confusion
-Fixed several issues related to the Bachelors in Mixology achievement
-Added a simple tooltip to show which juices have and have not be collected before
-Fixed an issue where the SNAFU checklist would disappear too quickly
-Added a simple tooltip to each SNAFU checklist section
-
----
-
-## 37. PeeVPee
-
-- **AppID:** 5086460
-- **Title:** Release Date Update
-- **Published:** 2026-11-09T11:57:39Z
-- **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5086460/view/674011071215829336
-- **GID:** 674011071215829336
-
-### Announcement text
-
-Hi everyone,
-We have news to share about the 
-release of
-
-PeeVPee
-. We were really excited to launch the game today. However, due to longer than normal wait times for Steam build approval, we can't launch the game until Steam approves the build.
-You may have heard about similar issues with other games recently. Unfortunately, we got hit by the same issue, even though we sent our build for approval well in advance. We haven't heard back from the Steam review team in almost two weeks, and we can't launch the game without that approval.
-We're planning to release sometime soon when the build is approved. We'll keep you updated about the new release date as soon as possible.
-If you haven't already, make sure to 
-wishlist and follow PeeVPee
-so you get notified the moment the game goes live!
-https://store.steampowered.com/app/5086460/PeeVPee/?snr=1_5_1100__1100&utm_source=steamwidget
-Thank you for your understanding and patience. We're looking forward to getting the game into your hands!
-
----
-
-## 38. Chip Builder
+## 43. Chip Builder
 
 - **AppID:** 5095670
-- **Title:** Chip Builder now speaks Arabic and Hebrew
-- **Published:** 2026-11-09T10:38:19Z
+- **Title:** Minor fix for the code editor
+- **Published:** 2026-11-16T15:58:20Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5095670/view/705536268691308927
-- **GID:** 705536268691308927
+- **URL:** https://store.steampowered.com/news/app/5095670/view/693151734943450255
+- **GID:** 693151734943450255
 
 ### Announcement text
 
-Chip Builder now comes in Arabic (العربية) and Hebrew (עברית), next to English, Traditional Chinese, Korean, Japanese, German, French, Spanish and Brazilian Portuguese. Every mode is translated: the campaign, Build a Computer and FAB CEO.
-What is translated
-Every screen:
-menus, settings, level briefings, step-by-step guides, test results, tooltips and messages.
-The campaign:
-all 12 chapters and 49 levels, with their stories, hints and test cases.
-Build a Computer:
-every milestone's task, hints and result card, the program panels and the device panels.
-FAB CEO:
-every screen, card, news line, press question and board review.
-The FAB CEO manual:
-every chapter is translated, and every picture of a game screen was taken again from the game in each language.
-Films:
-the intro, the Chapter 10 film and the FAB CEO tutorial show captions in Arabic and Hebrew. The narration stays in English.
-Right to left:
-Arabic and Hebrew text runs right to left, and the Arabic letters join as they should. Circuits, truth tables and programs keep their left-to-right layout.
-Numbers:
-the digits stay 0-9, and money and percentages look as they do in English ($1.6M, 35%).
-Switching language
-Ten small round flags sit on the main menu and on the settings page. Click a flag and the game switches at once, even in the middle of a level, and it remembers your choice. The game starts in English the first time you play it. Your saves work in every language.
-Good to know
-Part names, pin names, opcodes and register names stay as they are in every language, because your circuits and programs use them.
-The names of people, companies and towns in FAB CEO stay as they are in English, in Latin letters.
-Thank you for playing. Tell us in the discussions if a translation reads oddly: we fix every report.
+This update brings a minor fix for the code editor.
 
 ---
 
-## 39. Battle Planes Multiplayer
+## 44. Chip Builder
 
-- **AppID:** 3373790
-- **Title:** What's new in Battle Planes 7.39
-- **Published:** 2026-11-09T04:31:51Z
+- **AppID:** 5095670
+- **Title:** Chip Builder now runs natively on Mac
+- **Published:** 2026-11-16T11:16:45Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/3373790/view/680766470739722456
-- **GID:** 680766470739722456
+- **URL:** https://store.steampowered.com/news/app/5095670/view/693151734943450207
+- **GID:** 693151734943450207
 
 ### Announcement text
 
-What's new in version 7.39:
-- Challenge a friend: they get the invite in the lobby or while searching for a match
-- Rematch now reaches your opponent even after they left the game
-- 45-second reconnect if your connection drops, with a countdown
-- New Shuffle button to place your planes instantly
-- Faster login, cleaner lobby, bigger Top Elo list
-- Send feedback right from the game
-- Many fixes for online matches
+Chip Builder now runs natively on macOS.
+If you own the game on Steam, open your Steam library on a Mac and install it. You do not need to buy it again.
+What you get on Mac:
+The full game: all 12 chapters, Build a Computer and FAB CEO.
+All 11 languages, the story cutscenes and the lessons.
+Steam achievements, and Steam Cloud saves between your Macs.
+You need a Mac with Apple Silicon (M1 or later) and macOS 14 Sonoma or later. Intel Macs are not supported.
+Windows, Linux and Steam Deck players get no download. Nothing changes for you.
+If something does not look right on your Mac, please tell us in the discussions. Thank you for playing!
 
 ---
 
-## 40. Infinigon
+## 45. Ezaron Defense
 
-- **AppID:** 5384320
-- **Title:** Update: Codex fix for Autopilot and Theorems
-- **Published:** 2026-11-08T17:53:24Z
+- **AppID:** 1097750
+- **Title:** Remaster Update: Controller & Steam Deck Support, New Interface
+- **Published:** 2026-11-16T08:30:34Z
 - **Author:** (not provided)
-- **URL:** https://store.steampowered.com/news/app/5384320/view/674011071215829143
-- **GID:** 674011071215829143
+- **URL:** https://store.steampowered.com/news/app/1097750/view/719047432802928929
+- **GID:** 719047432802928929
 
 ### Announcement text
 
-Fixed
-Eternal Autopilot and Golden Memory keep Autopilot and Theorems unlocked after a Fold, but the nodes after them (Autopilot speed, Axioms, Lemma) stayed locked. They now unlock again on your next climb.
-Golden Memory now stacks properly: you get the golden shape from Theorems, plus Axioms, plus Golden Memory's extra ones. Holding 6 Theorem levels in a single run (the Mathematician achievement) is possible again.
+Hello defenders!
+A little while ago, Ezaron Defense passed 
+100 reviews on Steam
+. For a small team and for our very first game, that's a milestone we honestly didn't expect to reach, and every single one of those reviews was written by one of you. Thank you!
+That milestone also made us look back. 
+Ezaron Defense
+was our first project, and it will always have a special place for us. In the five years since launch we've learned a lot as developers, and what players expect from a game has changed too. After all this time, we felt it was the right moment to give something back to the community that kept Ezaron alive.
+So we went back to Ezaron and gave it the revision it deserves. The result is our biggest update ever, with new features, a long list of bug fixes and quality-of-life improvements, 
+free for everyone who owns the game
+.
+The 
+Remaster Update
+is live today. Here are the highlights:
+Full controller support. Play the entire game with a gamepad, using console-style controls built for it, with on-screen prompts that match your controller.
+Steam Deck compatible. The game is fully playable on Steam Deck right now. We've submitted it for Steam Deck Verified and are waiting for the review.
+A brand new interface. Every menu, window and battle screen has been redesigned in a new "gold and stone" style.
+The full list of changes is below.
+Controller and Steam Deck
+Play the whole game with a gamepad. The controls were designed for consoles, not an emulated mouse cursor. A glowing ring jumps between build spots and towers, and the camera follows it.
+Your controller's real buttons on screen. Xbox, PlayStation or Steam Deck icons are detected automatically and switch instantly if you change controllers.
+Context-aware controls bar at the bottom of the screen, showing what each button does right now.
+Automatic switching between mouse and controller.
+Adjustable UI scale from 60% to 120% (Options › Controls). It defaults to 80% on PC and 100% on the Steam Deck's smaller screen.
+Controls in a level:
+Camera / select a spot: left stick / right stick or D-pad
+Build on an empty spot: A B X Y (one per tower)
+Tower panel (upgrade / sell): A on a built tower
+Cast spells: hold LB, aim, then A–Y (RB + A for spell 5)
+Show all tower ranges: hold R3 (Alt on keyboard)
+Zoom / next wave / pause: LT/RT · View · Start
+A new look: gold and stone
+Redesigned interface everywhere: new buttons, windows, engraved titles and fonts (Cinzel and Signika).
+New main menu with an intro animation and three save slot cards showing town level, campaign progress, stars, gold, crystals and when you last played.
+New battle HUD: tower and spell cards, a clearer Spawn button and new speed and pause buttons.
+New tower range indicator in gold, with a glow and a dashed outline. Hold Alt (or R3) to see the range of every tower at once.
+Town windows, tooltips, the Ezaronpedia, pause menus and end screens all restyled.
+Better graphics: linear colour, ambient occlusion, warm colour grading, anti-aliasing, new stylized water on 15 maps, retuned level lighting and new hit effects.
+Smarter battles
+Battle report. At the end of every level an animated summary shows play time, kills, lives lost, gold earned and spent, towers built, your MVP tower and the damage dealt by each tower type.
+Tower tooltips with stats. Damage, DPS, attack speed, range, splash, critical chance and on-hit effects. When upgrading, the current and new values are shown side by side, green if better, red if worse.
+Call waves early for bonus gold. Calling the next wave early pays up to 25% of that wave's kill gold. The bonus shrinks over 20 seconds, so the sooner you call, the more you earn. At most two waves can be on the map at once.
+Health bar setting. Show enemy health bars always, only on damaged enemies (the default), or never.
+Bug fixes
+The camera no longer keeps scrolling when the mouse leaves the game window near an edge.
+A selected tower snaps into place right away, so "Cannot build here" no longer appears on valid - spots.
+Enemy health bars, damage numbers and build buttons stay in place at any UI scale.
+Damage over time and damage to shields are credited to the right tower.
+Main menu visual effects are no longer lost after a restart.
+Translations and achievements load correctly no matter where the game is started from.
+The original achievements were fixed as well. They are now saved to Steam reliably, chapter achievements unlock after the chapter's last level, the stars achievement counts campaign stars, and kills by poison and fire now count.
+Coming next
+New Steam features. Steam Cloud saves keep your progress in sync between your PC and your Deck, and Leaderboards let you compare your results with players around the world.
+New Steam achievements. Five new achievements built around the new features, plus fixes for the original sixteen.
+More Steam Deck polish while the Verified review is under way: a dedicated graphics profile and an on-screen keyboard for profile names.
+Fine-tuning cont
+
+[Content truncated by collector]
 
 ---
